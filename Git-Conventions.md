@@ -40,7 +40,7 @@ Directory names are PascalCase, while the branch name is camelCase.
 
 # Pull request conventions:
 * Before making a pull request the feature must have been tested with develop pulled to the feature branch.
-* After a pull request is complete, and it's been confirmed that that branch is no longer needed, the branch is to be removed (Any removed branches can be found under Insight/Network [here](https://github.com/WizelfMike/freesamples/network) on the Github page). 
+* After a pull request is complete, and it's been confirmed that that branch is no longer needed, the branch is to be removed (Any removed branches can be found under Insight/Network [here](https://github.com/WizelfMike/TackleTabby/network) on the Github page). 
 * Bugs, if found during testing, are not allowed to be pushed to Develop. These must be fixed before the process may continue. 
 * If the bug is found after the merge, or if it's a fundamental issue, these must be resolved on a separate branch (Bug/bugName).
 * Reviews in the Pull Request must be disclosed with an explanation, feedback and a code snippet highlighted.
@@ -49,4 +49,4 @@ Directory names are PascalCase, while the branch name is camelCase.
 # Push conventions:
 * A push commit must be concise, explaining what the push does in a short manner. 
 * A push must be performed at the end of the day. 
-* Or upon completion of a To Do on the [Trello](https://trello.com/b/c4JMQBFL/team-ate).
+* Or upon completion of a To Do on the [Trello](https://trello.com/b/QOF7UlZb/team-8-azerion).
