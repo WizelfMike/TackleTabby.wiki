@@ -104,3 +104,14 @@ Developers:
 | Mitchel | Worked out a technical design of a match 3 mechanic on paper, helped with creating User-Stories and also quickly gave a look at the game design document |
 
 ***
+
+### 21-03-2025
+#### Notes
+ - Only Mikey and Daan D are at school today
+
+#### standup
+Developers:
+| Name | Description |
+|------|-------------|
+| Mikey | Implementing F-Mod in Unity for sound and music, Started with creating a document to guide the artists in implementing their art in Unity |
+| Daan D | Continuing on the game design document |
