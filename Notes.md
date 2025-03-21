@@ -109,9 +109,18 @@ Developers:
 #### Notes
  - Only Mikey and Daan D are at school today
 
-#### standup
+#### Standup
 Developers:
 | Name | Description |
 |------|-------------|
 | Mikey | Implementing F-Mod in Unity for sound and music, Started with creating a document to guide the artists in implementing their art in Unity |
 | Daan D | Continuing on the game design document |
+
+#### Standdown
+Developers:
+| Name | Description |
+|------|-------------|
+| Mikey | Fmod is in unity, and started with the document |
+| Daan D | Applied improvements on the game design document |
+
+***
