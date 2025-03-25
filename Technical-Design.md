@@ -9,8 +9,18 @@ Since we are making a match-3 game, we need a way of detecting when a valid matc
 I came up with two idea's, one allowing for more complex shapes, the other only straight lines.
 
 ## Idea One: Complex
-The first idea I came up with was one that would allow to detect complex shapes. These complex shapes in the match-3 field could then be constructed as a connection tree. After the initial construction, the tree could be transposed such that the bottom-left icon is always the root. this Ensures an easy way of equality checks between the what's in the field and predefined allowed shapes.
+The first idea I came up with was one that would allow to detect complex shapes. These complex shapes in the match-3 field could then be constructed as a connection tree. After the initial construction, the tree could be transposed such that the bottom-left bait is always the root. this Ensures an easy way of equality checks between the what's in the field and predefined allowed shapes.  
+![Transposing of the tree](https://github.com/user-attachments/assets/8a1feaaf-893f-4b87-aef3-12fd6a6eeead)  
+
 
 ## Idea Two: Straight Lines
+The second idea that I came up with was a simple system: just recursively checking in straight directions and keeping track with a progress list. This system would check outwardly traversing the baits in the field starting from the updated bait.  
+![Surrounding detection](https://github.com/user-attachments/assets/2b4bdafe-2168-4c73-80c6-b1a825069775)  
+In the image above, the red lines show the directions which were tested for other baits of the same type/kind.
+
+## Pros and Cons
+### Pros
+Idea one:
+ - 
 
 ***
