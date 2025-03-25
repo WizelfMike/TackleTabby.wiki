@@ -21,6 +21,26 @@ In the image above, the red lines show the directions which were tested for othe
 ## Pros and Cons
 ### Pros
 Idea one:
- - 
+ - Allows for complex shapes
+ - Very customisable
+
+Idea two:
+ - Simple but elegant
+ - efficient in checking for validation
+
+### Cons
+Idea one:
+ - Some shapes could be too complex
+ - Equality checking is not efficient
+ - Building the tree may cause for double entries
+
+Idea two:
+ - Only simple shapes
+
+### Conclusion
+Considering that idea one offers way more than we need, is difficult to implement and bug prone; so we went with idea two.
+
+## Visual sheet
+
 
 ***
