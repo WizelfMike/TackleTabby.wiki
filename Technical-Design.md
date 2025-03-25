@@ -41,6 +41,6 @@ Idea two:
 Considering that idea one offers way more than we need, is difficult to implement and bug prone; so we went with idea two.
 
 ## Visual sheet
-
+![MatchAndValidate](https://github.com/user-attachments/assets/3faa0c02-e6ee-41c3-98b2-f659f062b729)
 
 ***
