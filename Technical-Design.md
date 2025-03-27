@@ -46,10 +46,10 @@ Considering that idea one offers way more than we need, is difficult to implemen
 ***
 
 # Combo Management
-Author: Mikey Clarke
-Created on: 27-03-2025
-Last edited on: 27-03-2025
-Last edited by: Mikey Clarke
+Author: Mikey Clarke  
+Created on: 27-03-2025  
+Last edited on: 27-03-2025  
+Last edited by: Mikey Clarke  
 
 ## Introduction
 In our match 3 game, every match you make is meant to represent a bait that the user wishes to use in a combo. The bait in the combo dictates what fish you catch. This feature is meant to log what combo the player has made, and display it in UI elements. 
