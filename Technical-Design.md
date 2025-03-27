@@ -65,3 +65,11 @@ When a match is made, the bait type matched will be sent to a Combo Handler game
 
 ### Cons:
 - Ui communication can be tough to set up depending on what data is being sent around. 
+
+### Conclusion:
+Considering that the only real con is linking the system with UI elements, this will be the approach we will take. 
+
+## Visual Sheet
+![Combo Manager Technical Design](https://github.com/user-attachments/assets/f2e3395f-b314-4aff-9620-4b0d08fe4fb4)
+
+***
