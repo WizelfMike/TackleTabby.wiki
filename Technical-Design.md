@@ -44,3 +44,24 @@ Considering that idea one offers way more than we need, is difficult to implemen
 ![MatchAndValidate](https://github.com/user-attachments/assets/3faa0c02-e6ee-41c3-98b2-f659f062b729)
 
 ***
+
+# Combo Management
+Author: Mikey Clarke
+Created on: 27-03-2025
+Last edited on: 27-03-2025
+Last edited by: Mikey Clarke
+
+## Introduction
+In our match 3 game, every match you make is meant to represent a bait that the user wishes to use in a combo. The bait in the combo dictates what fish you catch. This feature is meant to log what combo the player has made, and display it in UI elements. 
+
+## Idea:
+When a match is made, the bait type matched will be sent to a Combo Handler gameobject. This will then add that bait to a list. Once the list is full, it should be able to then send that as a combo to a future fish manager of some sort to then match the made combo with a list of fish. 
+
+## Pros and Cons: 
+
+### Pros:
+- Use and communication with the Combo Manager will be easy
+- Can offer some freedom for combo size
+
+### Cons:
+- Ui communication can be tough to set up depending on what data is being sent around. 
