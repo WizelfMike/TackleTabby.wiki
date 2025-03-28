@@ -202,3 +202,39 @@ Developers:
 | Mitchel | Wrote a technical design document for Match & Validate, created a central fish storage and started testing with an alpha-mask for the playing field |
 
 ***
+
+### 26-03-2025
+#### Notes
+ - Charlotte and Mikey are sick.
+
+#### Standup
+Artists:
+| Name | Description |
+|------|-------------|
+| Nym | Finishing up the sheets for the main character |
+| Simon | Continuing on with the sprites of the fishes |
+| Leanne | Working on UI concepts |
+| Dan | Continuing with concepts for the encyclopedia |
+
+Developers:
+| Name | Description |
+|------|-------------|
+| Daan D | Input detection of which block was swiped from |
+| Mitchel | Continuing with the alpha-mask, helping Daan in the detection and resolving feedback on field-item-destruction pull-request |
+
+#### Standdown
+Artists:
+| Name | Description |
+|------|-------------|
+| Nym | Finished the Character sprite sheet |
+| Simon | Worked on the sprites of the fishes |
+| Leanne | Worked on UI for the start-screen |
+| Dan | Worked on some concepts for the encyclopedia |
+
+Developers:
+| Name | Description |
+|------|-------------|
+| Daan D | Got the swapping of the baits in the field working |
+| Mitchel | Started with the cleanup of the playing field when a match was detected |
+
+***
