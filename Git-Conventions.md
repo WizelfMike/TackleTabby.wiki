@@ -45,6 +45,13 @@ Directory names are PascalCase, while the branch name is camelCase.
 * If the bug is found after the merge, or if it's a fundamental issue, these must be resolved on a separate branch (Bug/bugName).
 * Reviews in the Pull Request must be disclosed with an explanation, feedback and a code snippet highlighted.
 * Reviews must be concise. If there's any confusion with any feedback given under a pull request, a comment can be left under the review, or they can be approached in real life.
+* A pullrequest must always have what userstory it is and a small description of the feature 
+> example
+> ## Userstory
+> Userstory 0: [Trello](https://trello.com/c/tiBoMGDi/10-example-user-story-us-num-als-speler-will-ik-blank-omdat-blank)
+> ## Description
+> this does something in the game
+
 
 # Push conventions:
 * A push commit must be concise, explaining what the push does in a short manner. 
