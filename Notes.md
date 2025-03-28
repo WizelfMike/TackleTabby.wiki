@@ -164,3 +164,41 @@ Developers:
 | Mitchel | SCRUMMING, and worked on the match 3 detect & validate |
 
 ***
+
+### 25-03-2025
+#### Notes
+ - Dan and Leanne are both sick.
+ - Simon and Nym unavailable at 10:45
+ - Charlotte going home earlier because of personal reasons
+
+#### Standup
+Artists:
+| Name | Description |
+|------|-------------|
+| Simon | Starting on the sprites of the different fishes |
+| Nym | Continuing on the concepts for the main character |
+| Charlotte | Working further on the bait sprites |
+
+Developers:
+| Name | Description |
+|------|-------------|
+| Mikey | Finishing up the combo tracker, and looking what else to do on Trello |
+| Daan D | Continuing on the player input e.g. detection of swipes; and looking at pull requests |
+| Mitchel | Writing a Technical design for the detect & validate mechanic, and working on a central fish storage |
+
+#### Standdown
+Artists:
+| Name | Description |
+|------|-------------|
+| Simon | Finished up the sprites for a catfish and a whale-shark, started on the sprite of the axolotl |
+| Nym | Worked out the character concepts and which colours |
+| Charlotte | Finished up the sprites of the bait icons, started with some concepts for trash |
+
+Developers:
+| Name | Description |
+|------|-------------|
+| Mikey | Finished up the combo tracker system |
+| Daan D | Continued on with reading input from a mobile phone |
+| Mitchel | Wrote a technical design document for Match & Validate, created a central fish storage and started testing with an alpha-mask for the playing field |
+
+***
