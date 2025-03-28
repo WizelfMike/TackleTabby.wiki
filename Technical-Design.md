@@ -89,3 +89,17 @@ When a combo is complete, and the different bait types have been used, a fish mu
 ## Fish Manager
 ![Fish Manager Technical Design](https://github.com/user-attachments/assets/00dd4bdc-5737-4887-95c2-9b6d34e6c671)
 The Fish Manager communicates with the Combo Manager to get it's bait combo. 
+
+# bait swapping
+Author: Daan Dijkstra
+Created on: 28-03-2025  
+Last edited on: 28-03-2025  
+Last edited by: Daan Dijkstra
+
+## Introduction
+For our game we want the player to be able to create matches. In order to do that the player needs to be able to move the baits in a row of three. To achieve this we need a system to do that. One of the possible solutions for this is to have the player swipe from one bait to another swapping them.
+
+## Possible solution
+As a solution I wrote a system that make use of the unity input system. When the player taps on a spot on their phone and swipes in any direction. The position the player first tapps and the direction will be saved and used to determine what two baits will swap places. 
+
+## Requirements
