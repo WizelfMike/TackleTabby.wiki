@@ -277,3 +277,25 @@ Developers:
 | Mitchel | Helping with the swap-input, finalized the cleaning of a match upon validation, finished spawning back the bait after a match has been destroyed and applying the gravity to fill in the created gap as a result of removal |
 
 ***
+
+### 28-03-2025
+#### Notes
+ - Since this is an optional day, only the developers were at school.
+
+#### Standup
+Developers:
+| Name | Description |
+|------|-------------|
+| Mikey | Finishing up the fish-catching-manager, checking pull requests |
+| Daan D | Swapping and undo'ing of swapping coupling to the block-updates, writing a technical design for this mechanic, also checking pull-requests |
+| Mitchel | Creating a merge request for the respawning and gravity, writing a technical design for this, and helping Daan with the coupling of the block-updates. |
+
+#### Standdown
+Developers:
+| Name | Description |
+|------|-------------|
+| Mikey | Finished the fish-catching-manager, and wrote a technical design for this mechanic |
+| Daan D | Finished the undo'ing of the swapping, and started with a techincal design |
+| Mitchel | Merged the respawning and gravity mechanic, combined all the systems together to create a full input loop, and collected video-material for a technical design document |
+
+***
