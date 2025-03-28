@@ -238,3 +238,42 @@ Developers:
 | Mitchel | Started with the cleanup of the playing field when a match was detected |
 
 ***
+
+### 27-03-2025
+#### Notes
+ - Nym will arrive at school after 11:00
+
+#### Standup
+Artists:
+| Name | Description |
+|------|-------------|
+| Dan | Working on the final concepts of the encyclopedia, with colours |
+| Leanne | Continuing with the Main-menu UI, and starting with concepts for the playing-field background |
+| Simon | Finishing up the sprites of the fishes |
+| Charlotte | Continuing with the sprites of the trash |
+
+Developers:
+| Name | Description |
+|------|-------------|
+| Mikey | Writing a technical design for the Combo Management |
+| Daan D | Creating a build and testing it, writing a technical design for the bait swapping |
+| Mitchel | Finishing up the cleaning of the playing field after a match, starting with the system for respawning and applying a gravity effect |
+
+#### Standdown
+Artists:
+| Name | Description |
+|------|-------------|
+| Simon | Finished up the sprites of the fishes |
+| Charlotte | Finished up the sprites for trash |
+| Nym | Finishing up the chair for the main character to sit on |
+| Dan | Encyclopedia with colour concepts finished, started with the line-art |
+| Leanne | Finished up the start-screen, created a playfield background and concepts for a win-screen |
+
+Developers:
+| Name | Description |
+|------|-------------|
+| Mikey | Brought up to date with what went down yesterday, finished writing the techincal design for the combo Management, started with the Fish catching management |
+| Daan D | Started with the undo'ing of the swap when it didn't result in a match, with the help of Mitchel |
+| Mitchel | Helping with the swap-input, finalized the cleaning of a match upon validation, finished spawning back the bait after a match has been destroyed and applying the gravity to fill in the created gap as a result of removal |
+
+***
