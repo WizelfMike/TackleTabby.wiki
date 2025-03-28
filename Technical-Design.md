@@ -73,3 +73,19 @@ Considering that the only real con is linking the system with UI elements, this 
 ![Combo Manager Technical Design](https://github.com/user-attachments/assets/f2e3395f-b314-4aff-9620-4b0d08fe4fb4)
 
 ***
+
+# Fish Management
+Author: Mikey Clarke  
+Created on: 28-03-2025  
+Last edited on: 28-03-2025
+Last edited by: Mikey Clarke 
+
+## Introduction
+When a combo is complete, and the different bait types have been used, a fish must be caught. This fish must correspond to these bait types, and displayed to the player. 
+
+## Basic Fish Idea
+![Technical Design Fish](https://github.com/user-attachments/assets/9dffd003-d9ef-431f-afe3-062b1b6c5920)
+
+## Fish Manager
+![Fish Manager Technical Design](https://github.com/user-attachments/assets/00dd4bdc-5737-4887-95c2-9b6d34e6c671)
+The Fish Manager communicates with the Combo Manager to get it's bait combo. 
