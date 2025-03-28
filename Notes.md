@@ -124,3 +124,43 @@ Developers:
 | Daan D | Applied improvements on the game design document |
 
 ***
+
+### 24-03-2025
+#### Notes
+ - Simon arrives around 11:00 because of a medical reason
+ - Nym English oral exam at 09:30
+
+#### Standup
+Artists:
+| Name | Description |
+|------|-------------|
+| Nym | Working out the character designs |
+| Dan | Processing the feedback on the coloured concepts |
+| Charlotte | Working on the puzzle (bait) icons, requesting feedback and experimenting with colours |
+| Leanne | Creating thumbnails, Working on UI concepts |
+
+Developers:
+| Name | Description |
+|------|-------------|
+| Mikey | Making Trello in order, and picking up my first user-story |
+| Daan D | SCRUM planning, and picking up my first user-story |
+| Mitchel | SCRUM palling, making a prototype of the match 3 detection mechanic, and creating a technical design for it |
+
+#### Standdown
+Artists:
+| Name | Description |
+|------|-------------|
+| Charlotte | Finished the concepts for the bait after feedback |
+| Nym | Worked on concepts for the character design  |
+| Dan | Finished environmental colours, and worked on some concepts of the encyclopedia |
+| Leanne | Worked on some tree props concepts, and the thumbnails |
+| Simon | Searched for some fitting fonts, finished up the styleguide and made some concepts for the main character |
+
+Developers:
+| Name | Description |
+|------|-------------|
+| Mikey | SCRUMMING, and started with the bait combo-manager |
+| Daan D | SCRUMMING, and started with the player input |
+| Mitchel | SCRUMMING, and worked on the match 3 detect & validate |
+
+***
