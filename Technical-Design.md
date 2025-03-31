@@ -121,6 +121,7 @@ This event passes a list of the field-blocks that form a match as the argument.
 When we remove a match, we need to consider the following: we're building a mobile game. So destroying and creating new objects is not preferred.
 An easy and effective solution is using an Object-Pool. Here we can store the objects that formed a match to later retrieve from when placing them back in the field.  
 ![image](https://github.com/user-attachments/assets/d59338ae-d6cf-420d-99fa-6e01c4a7e612)  
-This component has two events, the former for conveying the info about which match was destroyed, and the latter to inform in which columns and their count.
+This component has two events, the former for conveying the info about which match was destroyed, and the latter to inform in which columns and their count.  
+![Unity_xAfN6KXte3](https://github.com/user-attachments/assets/ebd4218e-16f5-4064-a99c-5193c3254f0d)  
 
 ## Requirements
