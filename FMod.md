@@ -36,6 +36,16 @@ Inside of the PlayOneShot, the parameter is a string of the directory path for t
 
 ![image](https://github.com/user-attachments/assets/bbc12563-840b-4528-b20c-0f75234525f7)
 
+#### Loading The Samples:
+Calling Oneshots for the first time instantiates FMod. This can cause a lag spike depending on the machine, and especially in the Unity Editor. 
+To remedy this, you can add this line of code to your Audio Handler's start method:
+>```C#
+>private void Start()
+>{
+>    FMODUnity.RuntimeManager.WaitForAllSampleLoading();    
+>}
+>```
+
 #### Defining an FMod instance
 Instances are a bit more permanent. It's easier to edit any parameters on them and they're less likely to be lost than a OneShot. First you must define an Instance as a variable. 
 >```C#
