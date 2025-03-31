@@ -137,7 +137,7 @@ Now that we spawned the blocks back in at the top of their respective columns. W
 When a block lands, it searches around itself for a block of the same type. If one has been found, the cycle repeats itself. As can be seen in the gif above.
 
 ## Conclusion
-The entire process is build up with 2 separate systems: one that handles the removal, and another that handels the spawning and the falling. Combined they make this cycle possible where matches are removed an the playing field is filled again.  
+The entire process is build up with 2 separate systems: one that handles the removal, and another that handels the spawning and the falling. Combined they make this cycle possible where matches are removed and the playing field is filled again.  
 Another gif with debug-info:  
 ![Unity_B8c0LQPIxQ](https://github.com/user-attachments/assets/d3e5463a-dc2f-4948-a591-f0690138a20a)  
 This short gif demonstrates when a block is searching for other blocks and when block-updates are happening.
