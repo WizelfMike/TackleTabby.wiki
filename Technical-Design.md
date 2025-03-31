@@ -100,6 +100,7 @@ Last edited by: Daan Dijkstra
 For our game we want the player to be able to create matches. In order to do that the player needs to be able to move the baits in a row of three. To achieve this we need a system to do that. One of the possible solutions for this is to have the player swipe from one bait to another swapping them.
 
 ## Possible solution
-As a solution I wrote a system that make use of the unity input system. When the player taps on a spot on their phone and swipes in any direction. The position the player first tapps and the direction will be saved and used to determine what two baits will swap places. 
+As a solution I wrote a system that make use of the unity input system. When the player taps on a spot on their phone and swipes in any direction. The position the player first tapps and the direction will be saved and used to determine what two baits will swap places.   
+![BaitSwapping](https://github.com/user-attachments/assets/bf15af14-bd5f-4a8e-929b-a3ec0b73faed)
 
 ## Requirements
