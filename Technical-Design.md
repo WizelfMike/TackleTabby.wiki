@@ -141,3 +141,7 @@ The entire process is build up with 2 separate systems: one that handles the rem
 Another gif with debug-info:  
 ![Unity_B8c0LQPIxQ](https://github.com/user-attachments/assets/d3e5463a-dc2f-4948-a591-f0690138a20a)  
 This short gif demonstrates when a block is searching for other blocks and when block-updates are happening.
+
+## Visual Sheet
+![Removal&Refill](https://github.com/user-attachments/assets/a3d04492-f167-4904-bb69-74b1b448bfdb)
+
