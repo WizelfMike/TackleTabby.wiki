@@ -104,3 +104,23 @@ As a solution I wrote a system that make use of the unity input system. When the
 ![BaitSwapping](https://github.com/user-attachments/assets/bf15af14-bd5f-4a8e-929b-a3ec0b73faed)
 
 ## Requirements
+
+# Removing & Spawning & Falling
+Author: Mitchel Vonk  
+Created on: 31-03-2025  
+Last edited on: 31-03-2025  
+Last edited by: Mitchel Vonk  
+
+## Introduction
+A neccesity in match-3, is the cleaning of the playing field after creating a match. This is done by removing the found match, spawning them back in, and applying gravity to fill in the gaps in the field.
+
+## Match Removal
+To remove a match, we first need to know when a match is created by the player. Luckily, this is already communicated by the `MatchMediator`:  
+![image](https://github.com/user-attachments/assets/1f0aaaf4-dc54-4a10-a111-326b8e073906)  
+This event passes a list of the field-blocks that form a match as the argument.
+When we remove a match, we need to consider the following: we're building a mobile game. So destroying and creating new objects is not preferred.
+An easy and effective solution is using an Object-Pool. Here we can store the objects that formed a match to later retrieve from when placing them back in the field.  
+![image](https://github.com/user-attachments/assets/d59338ae-d6cf-420d-99fa-6e01c4a7e612)  
+This component has two events, the former for conveying the info about which match was destroyed, and the latter to inform in which columns and their count.
+
+## Requirements
