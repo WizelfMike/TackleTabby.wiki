@@ -93,7 +93,7 @@ The Fish Manager communicates with the Combo Manager to get it's bait combo.
 # bait swapping
 Author: Daan Dijkstra
 Created on: 28-03-2025  
-Last edited on: 28-03-2025  
+Last edited on: 31-03-2025  
 Last edited by: Daan Dijkstra
 
 ## Introduction
@@ -104,6 +104,11 @@ As a solution I wrote a system that make use of the unity input system. When the
 ![BaitSwapping](https://github.com/user-attachments/assets/bf15af14-bd5f-4a8e-929b-a3ec0b73faed)
 
 ## Requirements
+This system has to:
+
+* Detect the starting position when you touch your phone
+* Detect whether you're tapping or holding as an input on your phone
+* 
 
 # Removing & Spawning & Falling
 Author: Mitchel Vonk  
