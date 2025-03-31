@@ -124,4 +124,20 @@ An easy and effective solution is using an Object-Pool. Here we can store the ob
 This component has two events, the former for conveying the info about which match was destroyed, and the latter to inform in which columns and their count.  
 ![Unity_xAfN6KXte3](https://github.com/user-attachments/assets/ebd4218e-16f5-4064-a99c-5193c3254f0d)  
 
-## Requirements
+## Spawning
+After the match has been removed, we obviously need to repopulate the playing field - we can't keep a gaping hole in there.
+The match remover fires of an event `OnRemovedFromColumns` that passes the column-indices and count as an argument.
+Binding to this event, we can listen to how many blocks are destroyed and in which columns. Then we can retrieve the blocks from the previously mentioned Object-Pool, and place them above their respective columns:  
+![Unity_KtXG9smGLq](https://github.com/user-attachments/assets/754cd9d6-6530-47c3-b346-1befb8521381)  
+<sup>(This step is obviously hidden from the player via an alpha-mask)</sup>  
+
+## Gravity
+Now that we spawned the blocks back in at the top of their respective columns. We can apply gravity on the blocks.  
+![Unity_dOVY8NnaiZ](https://github.com/user-attachments/assets/f3d69f3d-b897-4e57-bfbd-57678543a18c)  
+When a block lands, it searches around itself for a block of the same type. If one has been found, the cycle repeats itself. As can be seen in the gif above.
+
+## Conclusion
+The entire process is build up with 2 separate systems: one that handles the removal, and another that handels the spawning and the falling. Combined they make this cycle possible where matches are removed an the playing field is filled again.  
+Another gif with debug-info:  
+![Unity_B8c0LQPIxQ](https://github.com/user-attachments/assets/d3e5463a-dc2f-4948-a591-f0690138a20a)  
+This short gif demonstrates when a block is searching for other blocks and when block-updates are happening.
