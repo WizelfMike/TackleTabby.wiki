@@ -114,6 +114,9 @@ This system has to:
 * Swap the bait on the starting position with the bait in the swipe direction
 * Make it toggleable to have swapped bait swap back if a match wasn't made
 
+## Visual Sheet
+![VisualSheetBaitSwapping](https://github.com/user-attachments/assets/bb40682f-093a-4233-9485-ed9fcea099e6)
+
 # Removing & Spawning & Falling
 Author: Mitchel Vonk  
 Created on: 31-03-2025  
