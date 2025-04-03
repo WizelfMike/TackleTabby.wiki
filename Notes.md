@@ -382,3 +382,42 @@ Developers:
 | Mitchel | Solved a bug where sometimes blocks wouldn't start falling, and copied the functional-design to the GitHub |
 
 ***
+
+### 02-04-2025
+#### Notes
+ - Dan not at school for medical reasons
+ - Leanne delayed
+ - Simon delayed
+
+#### Standup
+Artists:
+| Name | Description |
+|------|-------------|
+| Charlotte | Working on the logo-design |
+| Nym | Working out different colour-combinations of the fishing chair |
+| Simon | Finishing up the environment, and working on the presentation |
+
+Developers:
+| Name | Description |
+|------|-------------|
+| Mikey | Balancing the audio and working on the powerpoint |
+| Daan D | Working on the powerpoint, and the visual-sheet for bait-swapping |
+| Mitchel | Collecting gameplay material and working on the powerpoint |
+
+#### Standdown
+Artists:
+| Name | Description |
+|------|-------------|
+| Charlotte | Finished up th logo and started with an artsheet for documentation |
+| Nym | Finished up the fishing-chair and started with a storyboard to later create animations from |
+| Leanne | Worked on UI-concepts with colours |
+| Simon | Finished up environment and worked on the powerpoint presentation |
+
+Developers:
+| Name | Description |
+|------|-------------|
+| Mikey | Added a game-soundtrack, and correctly balanced the sound-effects |
+| Daan D | Worked on the powerpoint and helped fix a bug that happens on low fps |
+| Mitchel | Collected gameplay for the powerpoint, added mechanics to the poiwerpoint and fixed a bug with low fps |
+
+***
