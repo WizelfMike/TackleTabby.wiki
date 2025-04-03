@@ -334,3 +334,8 @@ Artists:
 Developers:
 | Name | Description |
 |------|-------------|
+| Mikey | Worked on audio/sound-effects and added them do the game |
+| Daan D | Fixed a bait-swapping bug and worked on the technical design for bait-swapping |
+| Mitchel | Wrote a technical design for the replacement/gravity and added a placeholder for the background to add to the environment |
+
+***
