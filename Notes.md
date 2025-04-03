@@ -299,3 +299,38 @@ Developers:
 | Mitchel | Merged the respawning and gravity mechanic, combined all the systems together to create a full input loop, and collected video-material for a technical design document |
 
 ***
+
+### 31-03-2025
+#### Notes
+ - Charlotte is sick
+ - Leanne got delayed by public transport
+ - Simon will be at school from 10:15 onwards
+
+#### Standup
+Artists:
+| Name | Description |
+|------|-------------|
+| Nym | Concepts for the player character fishing-chair |
+| Dan | Working on the Encyclopedia art |
+| Leanne | Ordering the art-documentation |
+| Simon | Working on environment-props, and ordering the daily notes |
+
+Developers:
+| Name | Description |
+|------|-------------|
+| Mikey | Talk with the other devs about the progress and planning |
+| Daan D | Fixing bugs, keeping Trello up-to-date and working on the functional design, and continuing with the techincal design for bait-swapping |
+| Mitchel | Technical design for the replacing and applying gravity, adding more fishes and environment |
+
+#### Standdown
+Artists:
+| Name | Description |
+|------|-------------|
+| Nym | Worked on the fishing-chair concepts and keeping track of the feedback |
+| Dan | Worked on the placeholder for the background, and finished the tacklebox and put it on google-drive |
+| Leanne | Fixed up some things of the persona, and documenting feedback |
+| Simon | Ordered the daily-notes and worked on the documentation of feedback |
+
+Developers:
+| Name | Description |
+|------|-------------|
