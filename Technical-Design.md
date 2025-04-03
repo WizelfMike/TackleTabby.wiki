@@ -93,7 +93,7 @@ The Fish Manager communicates with the Combo Manager to get it's bait combo.
 # bait swapping
 Author: Daan Dijkstra
 Created on: 28-03-2025  
-Last edited on: 01-04-2025  
+Last edited on: 03-04-2025  
 Last edited by: Daan Dijkstra
 
 ## Introduction
