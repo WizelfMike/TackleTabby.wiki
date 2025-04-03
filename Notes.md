@@ -339,3 +339,46 @@ Developers:
 | Mitchel | Wrote a technical design for the replacement/gravity and added a placeholder for the background to add to the environment, and added more fishes |
 
 ***
+
+### 01-04-2025
+#### Notes
+ - General problems with public transport
+ - Mikey couldn't get to school because of public transport
+ - Dan got delayed by public transport
+ - Mitchel got delayed by public transport
+ - Simon had to go home at 13:10 for medical reasons
+ - Leanne is sick.
+
+#### Standup
+Artists:
+| Name | Description |
+|------|-------------|
+| Dan | Finishing up the tackle-box, the tackle-box buttons, working on documntation, and starting with the presentation |
+| Charlotte | Slight changes to the sprites for the trash |
+| Nym | Finishing up the fishing-chair and working on documentation |
+| Simon | Finishing the environment-thumbnail of Dan |
+
+Developers:
+| Name | Description |
+|------|-------------|
+| Mikey | Working on sound effects & music |
+| Daan D | Finishing up the technical design for bait-swapping, putting the functional-design on GitHub and helping with the presentation |
+| Mitchel | Fixing unstable falling with lower framerates, getting gameplay material for the presentation |
+
+#### Standdown
+Artists:
+| Name | Description |
+|------|-------------|
+| Dan | Started with the presentation, finished up the tackle box and the buttons |
+| Charlotte | Finished the first type of trash, and started with sketches for some logo-ideas |
+| Nym | Working out ideas for the fishing-chair to get feedback and the sitting position of the character in their chair |
+| Simon | Worked out the environment thumbnail of Dan |
+
+Developers:
+| Name | Description |
+|------|-------------|
+| Mikey | Worked on sound-effects & game-audio-track |
+| Daan D | Worked on the technical design for the bait-swapping, helped with solving the unstable falling bug, and helped with the presentation |
+| Mitchel | Solved a bug where sometimes blocks wouldn't start falling, and copied the functional-design to the GitHub |
+
+***
