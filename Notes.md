@@ -436,3 +436,25 @@ Artists:
 Developers:
 | Name | Description |
 |------|-------------|
+| Mikey | Working on the gameplay flowchart and the powerpoint |
+| Daan D | Working on the visual sheet for bait swapping, trying to fix a swapping bug, and helping with the powerpoint |
+| Mitchel | Helping with the powerpoint, giving feedback on flowchart and visual sheet, writing the notes on GitHub |
+
+#### Standdown
+Artists:
+| Name | Description |
+|------|-------------|
+| Charlotte | Art-sheet for turning in has been brought up to date |
+| Dan | Worked on the icons for the encyclopedia, and on art-documentation |
+| Nym | Worked on the storyboard for the fishing animation, and worked on art-documentation |
+| Leanne | Helped with the powerpoint presentation, and worked on art documentation |
+| Simon | Worked on the powerpoint and art documntation |
+
+Developers:
+| Name | Description |
+|------|-------------|
+| Mikey | Worked on the gameplay flowchart and added it to GitHub with a clear discription of the different parts |
+| Daan D | Worked on the powerpoint, the visual sheet for bait-swapping, and helped fixing the swapping bug |
+| Mitchel | Helped with the powerpoint, copied over the notes to GitHub, fixed the swapping bug and made a new gameplay video for in the powerpoint |
+
+***
