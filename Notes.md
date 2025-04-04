@@ -421,3 +421,18 @@ Developers:
 | Mitchel | Collected gameplay for the powerpoint, added mechanics to the poiwerpoint and fixed a bug with low fps |
 
 ***
+
+### 03-04-2025
+#### Standup
+Artists:
+| Name | Description |
+|------|-------------|
+| Charlotte | Working on artsheet documentation |
+| Dan | Working on the icons for the fishes and art documentation |
+| Nym | Working on the story-board for the main character and on art documentation |
+| Leanne | Working on the powerpoint and art documentation |
+| Simon | Working on the powerpoint and art documentation |
+
+Developers:
+| Name | Description |
+|------|-------------|
