@@ -157,3 +157,29 @@ This short gif demonstrates when a block is searching for other blocks and when 
 ## Visual Sheet
 ![Removal&Refill](https://github.com/user-attachments/assets/a3d04492-f167-4904-bb69-74b1b448bfdb)
 
+# Encyclopedia
+Author: Daan Dijkstra
+Created on: 08-04-2025  
+Last edited on: 08-04-2025  
+Last edited by: Daan Dijkstra
+
+## Introduction
+For our game we want the player to be able to look at their progress in catching fish. To achieve this we need a system to gather all the necessary data and show it on the UI of the encyclopedia.
+
+## Possible solution
+As a solution I made a system that locks all the entries in the encyclopedia, whenever the player fishes up a fish. The entry for that fish gets unlocked or updated. when the player clicks on an unlocked entry it will display the data based off the data it got from the FishManager.  
+![Encyclopedia entry](https://github.com/user-attachments/assets/2dcbdccf-5e2f-47d6-a41f-18ce72f6026a)
+
+## Requirements
+This system has to:
+* Open and close the UI of the encyclopedia
+* Unlock the buttons of the fishes the player has already caught
+* Display the fish sprite of the selected fish entry
+* Display the name of the selected fish entry
+* Display the combo the player needs to make to recatch the selected fish entry
+* Display the biggest caught size of the selected fish entry
+* Open the previous selected fish entry when reopening the encyclopedia
+
+## Visual Sheet
+![encyclopedia VisualSheet](https://github.com/user-attachments/assets/7c82ead8-939c-4134-93f7-8c2b5ca55ec0)
+
