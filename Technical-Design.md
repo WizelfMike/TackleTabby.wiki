@@ -181,5 +181,6 @@ This system has to:
 * Open the previous selected fish entry when reopening the encyclopedia
 
 ## Visual Sheet
-![encyclopedia VisualSheet](https://github.com/user-attachments/assets/7c82ead8-939c-4134-93f7-8c2b5ca55ec0)
+![encyclopedia VisualSheet](https://github.com/user-attachments/assets/7611a1d9-e0cd-4825-90fa-df289b3b0b03)
+
 
