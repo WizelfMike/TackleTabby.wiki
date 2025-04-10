@@ -183,4 +183,19 @@ This system has to:
 ## Visual Sheet
 ![encyclopedia VisualSheet](https://github.com/user-attachments/assets/7611a1d9-e0cd-4825-90fa-df289b3b0b03)
 
+# Hunger bar
+Author: Daan Dijkstra
+Created on: 10-04-2025  
+Last edited on: 10-04-2025  
+Last edited by: Daan Dijkstra
 
+## Introduction
+For our we want a hunger mechanic so we can attach that to our lose condition. To achieve this we need a system to change the amount of hunger depending on what the player fishes up.
+
+## Possible Solution
+As a solution I made a system to keep track of the satiation level and to update the UI whenever the satiation level changes. When the player fishes up a fish the satiation amount goes up by a value defined in the fish itself. When the player fishes up trash the satiation amount goes down by one.  
+![Hungerbar](https://github.com/user-attachments/assets/94c00ca6-543b-449e-8405-384365f4d63d)
+
+## Requirements
+This system has to:
+* 
