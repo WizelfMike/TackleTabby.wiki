@@ -485,7 +485,7 @@ Developers:
 Artists:
 | Name | Description |
 |------|-------------|
-| Charlotte | Worked on different types of animations for the bait-matching |
+| Charlotte | Worked on different types of animations concepts for the bait-matching |
 | Dan | Created the tacklebox. Finished the text-bubble. And worked on hunger concepts |
 | Nym | Finished the storyboard of the main-character standing up from his seat and walking away |
 | Leanne | Updated the Trello. Worked on 3 concpets for the idle story-board |
@@ -501,3 +501,112 @@ Developers:
 
 ### 08-04-2025
 #### Notes
+ - Charlotte is sick.
+ - Dan is sick.
+ - Leanne is sick.
+ - Mikey is sick.
+
+#### Standup
+Artists:
+| Name | Description |
+|------|-------------|
+| Nym | Finishing up the lose story-board |
+| Simon | Finishing up the catching story-board |
+
+Developers:
+| Name | Description |
+|------|-------------|
+| Daan D | Updating the encyclopedia branch with develop |
+| Mitchel | Finishing up the encyclopedia |
+
+#### Standdown
+Artists:
+| Name | Description |
+|------|-------------|
+| Nym | Finished up the lose story-board |
+| Simon | Finished up the catching story-board |
+
+Developers:
+| Name | Description |
+|------|-------------|
+| Daan D | Finished up the encyclopedia, and started with the technical design for the encyclopedia |
+| Mitchel | Finished up the encyclopedia with Daan |
+
+***
+
+### 09-04-2025
+#### Notes
+ - Leanne still stick
+ - Mikey still sick
+
+#### Standup
+Artists:
+| Name | Description |
+|------|-------------|
+| Charlotte | Working out the bait match animations from the concepts |
+| Dan | Working out the hunger bar from concepts. Working on the open encyclopedia button and encyclopedia menu-title |
+| Nym | Continuing on the main-character walking away animations |
+| Simon | Working on the catching process animation |
+
+Developers:
+| Name | Description |
+|------|-------------|
+| Daan D | SCRUM. Picking up the new user-stories. Talking with the teacher about outcomes of the english exams |
+| Mitchel | SCRUM. Picking up the new user-stories |
+
+#### Standdown
+Artists:
+| Name | Description |
+|------|-------------|
+| Charlotte | Worked on the animations for the bait matching |
+| Dan | Worked on the hunger-bar sprites. UI buttons for opening/closing the encyclopedia. And worked on the catch pop-up art |
+| Nym | Worked on a sketch of the  fishing up animation |
+| Simon | Worked on the catching process animation sketch |
+
+Developers:
+| Name | Description |
+|------|-------------|
+| Daan D | SCRUM. Started with the hunger-bar mechanic |
+| Mitchel | SCRUM. Added some art to the catalogue (new name of the encyclopedia): open/close buttons. Worked on the catching a fish pop-up |
+
+***
+
+### 10-04-2025
+#### Notes
+ - Mikey is present today, but will leave earlier as he is not feeling fully well yet.
+
+#### Standdup
+Artists:
+| Name | Description |
+|------|-------------|
+| Charlotte | Exporting and showing the final bait-match animations |
+| Dan | Working on more catalogue UI parts. Working on the Pause-menu button. And working on Documentation of feedback |
+| Nym | Continuing with the fishing animation |
+| Leanne | Working on the Main-character Idle animation |
+| Simon | Finishing up the catching animation |
+
+Developers:
+| Name | Description |
+|------|-------------|
+| Mikey | Putting more audio into the game like sound-effects. And started on the progress saving system |
+| Daan D | Finishing up the hunger mechanic, and writing a technical design for it |
+| Mitchel | Finally getting to putting the main-menu into the game |
+
+#### Standdown
+Artists:
+| Name | Description |
+|------|-------------|
+| Charlotte | Finished the bait-match animations, and worked on the catalogue menu-title art |
+| Dan | Worked on art for the pause-menu. Worked on a concept for the volume slider/button. And worked on feedback documentation |
+| Nym | Finished up the fishing animation sketch |
+| Leanne | Worked on the main-character idle animation |
+| Simon | Finished the main-character catching animation |
+
+Developers:
+| Name | Description |
+|------|-------------|
+| Mikey | Worked on putting more audio/sound effects into the game, like for when you catch a fish |
+| Daan D | Finished the core of the hunger mechanic, checked some pull-requests. And started with the techincal design for the hunger mechanic |
+| Mitchel | Put the main-menu into the game. And put the bait-match animation into the game |
+
+***
