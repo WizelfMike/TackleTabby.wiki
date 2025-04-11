@@ -2,7 +2,7 @@
 
 | Feedback | Applying of feedback |
 |----------|----------------------|
-| Not high enough working pace | <ul><li>Focus on exams necessities first</li><li>Setting (micro)-deadlines for yourself</li><li>Keep to schedule</li><li>If you finish your task earlier, ask or check on Trello what you can do</li></ul> |  
+| Increase working pace | <ul><li>Focus on exams necessities first</li><li>Setting (micro)-deadlines for yourself</li><li>Keep to schedule</li><li>If you finish your task earlier, ask or check on Trello what you can do</li></ul> |  
 |||
 | Too high of a noise level | <ul><li>Addressing each other when it gets too loud</li><li>Discussions could be less loud</li><ul> |
 |||
@@ -15,3 +15,31 @@
 | Inadequacy of given feedback | <ul><li>Always give feedback</li><li>Give a reason: instead of just "I like this" say "I like this because, this, that so-and-so" (constructive feedback)</li></ul> |
 |||
 | Communication could be better | <ul><li>Always indicate your status in Discord and Teams, in terms of health and delay of public transport </li></ul> |
+|||
+| Distraction | <ul><li>Try as little as possible to pull others in with it</li><li>Clearly indicate that you need to continue working when someone is distracting you</li></ul> |
+|||
+| Lax in checking each other's work | <ul><li>If you are going to take a break, show what you did before that.</li><li>Some more frequent check-ups on each other's work</li></ul> |
+|||
+| Documentation | <ul><li>Try not to spend too long on documentation in a day</li><li>Start documentation 15 min before stand-down (feedback)</li></ul> |
+|||
+| Do not be away/unavailable for too long | <ul><li>Indicate how long you will be gone for</li><li>Be clear where you are and what you are going to do (walk around, take a break, etc)</li></ul> |
+|||
+| Devs have to write their own code | <ul><li>Do not write the code for one of the other developers</li><li>When helping another developer, do so by giving examples instead of rewriting their code</li></ul> |
+|||
+| Good pacing | <ul><li>Maintaining working tempo</li><li>Sticking to schedules and deadlines</li></ul> |
+|||
+| Having a working minimal viable product | <ul><li>Adhere well to the code conventions and the style guide</li><li>Regular testing of the game</li></ul> |
+|||
+| Being consistent in the art-style | <ul><li>Adhering to the art-style</li></ul> |
+|||
+| Good variation of the game concepts | <ul><li>Keep sending your ideas/concepts when they come to mind</li></ul> |
+|||
+| Good sound-tracks and sound-effects | <ul><li>The music in the game is very well done</li><li>We need to add more sound-effects</li></ul> |
+|||
+| Keeping a mature work-ethic | <ul><li>Open to feedback, change and communication</li><li>Collaboration is good</li><li>Good Communication</li><li>Often discussed what we want to change</li></ul> |
+|||
+| Good looking presentation-slides | <ul><li>Next presentation take enough time to make it</li></ul> |
+|||
+| Planning | <ul><li>We need to keep to a realistic planning</li></ul> |
+
+***
