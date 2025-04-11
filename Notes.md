@@ -458,3 +458,46 @@ Developers:
 | Mitchel | Helped with the powerpoint, copied over the notes to GitHub, fixed the swapping bug and made a new gameplay video for in the powerpoint |
 
 ***
+
+## Sprint 2
+### 07-04-2025
+#### Notes
+ - Charlotte was delayed by public transport
+ - Mikey is sick
+
+#### Standup
+Artists:
+| Name | Description |
+|------|-------------|
+| Charlotte | Bait puzzle icons, possible storyboard.Different types of animation. |
+| Dan | Making the tacklebox fix, lineart of fishes. Concepts hunger bar + text-bubble. UI buttons, pause, open encyclopedia. |
+| Nym | Storyboard of main-character walking away |
+| Leanne | Updating Trello. Storyboards idle animations. UI help, if needed. |
+| Simon | Update Trello. Storyboard fish catch, finishing the first bit |
+
+Developers:
+| Name | Description |
+|------|-------------|
+| Daan D | Creating User-stories with Mitchel. Sprint refinement |
+| Mitchel | Creating User-stories with Daan. Sprint refinement |
+
+#### Standdown
+Artists:
+| Name | Description |
+|------|-------------|
+| Charlotte | Worked on different types of animations for the bait-matching |
+| Dan | Created the tacklebox. Finished the text-bubble. And worked on hunger concepts |
+| Nym | Finished the storyboard of the main-character standing up from his seat and walking away |
+| Leanne | Updated the Trello. Worked on 3 concpets for the idle story-board |
+| Simon | Updated the Trello. Finished the fishing story-board for the first half, started with the second half. |
+
+Developers:
+| Name | Description |
+|------|-------------|
+| Daan D | Put a first working version of the encyclopedia in the game. User-testing for HLO |
+| Mitchel | Helped with Daan on the encyclopedia. Made it so the size of the caught fish is proportional to your combo size. Also user-tested for HLO |
+
+***
+
+### 08-04-2025
+#### Notes
