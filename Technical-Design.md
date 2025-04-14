@@ -186,7 +186,7 @@ This system has to:
 # Hunger bar
 Author: Daan Dijkstra
 Created on: 10-04-2025  
-Last edited on: 10-04-2025  
+Last edited on: 14-04-2025  
 Last edited by: Daan Dijkstra
 
 ## Introduction
@@ -198,4 +198,5 @@ As a solution I made a system to keep track of the satiation level and to update
 
 ## Requirements
 This system has to:
+* Keep track of the current satiation amount.
 * 
