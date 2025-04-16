@@ -203,3 +203,12 @@ This system has to:
 * Be able to call an event when the satiation amount is zero.
 
 ## Visual Design
+
+
+# Save and Load
+
+## Introduction
+Mobile games are very loose with their play time. Therefor, if you were to quit the game and lose all your progress, it wouldn't exactly be pleasant. Hence the need for saving and loading.
+
+## Solution
+From the list of possible solutions for saving and loading, going for the basic file creation, encrypting and recalling would be the easiest, quickest, and efficient. 
