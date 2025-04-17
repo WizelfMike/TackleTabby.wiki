@@ -63,7 +63,7 @@ Developers:
 | Mikey | Brainstomred on a match 3 mechanic, and had the CGI at 14:20 |
 | Daan D | Also brainstomred on a match 3 mechanic, helped with the Trello board and the GitHub and started on a game design document in teams; CGI at 14:20 |
 | Mitchel | Worked on a concept for the match 3 mechanic, Helped with the Trello and GitHub; CGI at 14:20 |
-
+https://trello.com/c/TGXjRwnb/41-us-8-als-speler-wil-ik-een-vis-encyclopedie-zodat-ik-mijn-visvoortgang-kan-bijhouden-50
 ***
 
 ### 20-03-2025
@@ -606,7 +606,47 @@ Developers:
 | Name | Description |
 |------|-------------|
 | Mikey | Worked on putting more audio/sound effects into the game, like for when you catch a fish |
-| Daan D | Finished the core of the hunger mechanic, checked some pull-requests. And started with the techincal design for the hunger mechanic |
+| Daan D | Finished the core of the hunger mechanic, checked some pull-requests. And started with the technical design for the hunger mechanic |
 | Mitchel | Put the main-menu into the game. And put the bait-match animation into the game |
+
+***
+
+### 14-04-2025
+#### Notes
+ - Simon is sick
+ - Daan D has his Dutch exams at 12:30
+ - Mikey has his Dutch exams at 11:30
+
+#### Standup
+Artists:
+| Name | Description |
+|------|-------------|
+| Charlotte | Finishing up the catalogue title |
+| Dan | Starting with the environment fish animations |
+| Nym | Working on the main-character fishing animation |
+| Leanne | Starting with the first two main-character idle animations |
+
+Developers:
+| Name | Description |
+|------|-------------|
+| Mikey | Saving of player progress data |
+| Daan D | Fixing catalogue bug |
+| Mitchel | Upgrading the catalogue to display bait info of not yet caught fish. And beginning with the main-character if first idle animation is finished |
+
+#### Standdown
+Artists:
+| Name | Description |
+|------|-------------|
+| Charlotte | Finished the catalogue title |
+| Dan | Started with the environment fish swimming animations |
+| Nym | Almost finished with the main-character fishing animation |
+| Leanne | Finished the first idle animation |
+
+Developers:
+| Name | Description |
+|------|-------------|
+| Mikey | Started with the core of the saving system |
+| Daan D | Helped with fixing the catalogue open/close bug. And continued with the technical design for the hunger mechanic |
+| Mitchel | Upgraded the catalogue, main-character has been put into the game with the first idle animation, and fixed the open/close bug of the catalogue together with Daan |
 
 ***
