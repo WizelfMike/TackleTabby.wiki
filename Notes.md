@@ -687,3 +687,42 @@ Developers:
 | Daan D | Did a user-test today, started with processing the feedback, and worked a little on the technical design for the hunger-mechanic |
 
 ***
+
+### 16-04-2025
+#### Notes
+ - Nym will arrive at around 10:30 due to an appointment
+ - Simon will arrive at around 12:00 due to an appointment
+
+#### Standup
+Artists:
+| Name | Description |
+|------|-------------|
+| Charlotte | Starting with background environment animations |
+| Dan | Finishing up all the environment fish animations |
+| Leanne | Finishing up the second main-character idle animation, and working on documentation |
+
+Developers:
+| Name | Description |
+|------|-------------|
+| Mikey | Sitting together with Daan on the feedback from the user-test. Working further on the Save-system. |
+| Daan D | Together with Mikey and Mitchel on the feedback from the user-test |
+| Mitchel | Helping Mikey with saving the `FishDefinition` so the catalogue progress can be saved |
+
+#### Standdown
+Artists:
+| Name | Description |
+|------|-------------|
+| Charlotte | Started with the background tree animation |
+| Dan | Finished the environment fish swimming animation |
+| Nym | Worked out the main-character fishing animation from the sketch, started with the line-art |
+| Leanne | Almost finished with the second main-character idle animation |
+| Simon | Finished the main-keyframes of the second catching animation |
+
+Developers:
+| Name | Description |
+|------|-------------|
+| Mikey | Finished up the saving and loading system |
+| Daan D | Started with the highlighting of the catalogue, to guide the player to opening it at the start of the game |
+| Mitchel | Helped Mikey with the saving of the catalogue progress |
+
+***
