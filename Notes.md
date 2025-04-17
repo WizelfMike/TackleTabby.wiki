@@ -650,3 +650,40 @@ Developers:
 | Mitchel | Upgraded the catalogue, main-character has been put into the game with the first idle animation, and fixed the open/close bug of the catalogue together with Daan |
 
 ***
+
+### 15-04-2025
+#### Notes
+ - Charlotte is sick.
+ - Leanne and Simon are delayed.
+ - Mitchel has to leave at around 14:15 due to an appointment.
+ - Dan has to leave at around 14:00 also due to an appointment.
+
+#### Standup
+Artists:
+| Name | Description |
+|------|-------------|
+| Dan | Continuing with the environment fish animations: the turtle |
+| Nym | Continuing with the main-character fishing animation. Wants to have the line-art finished at the end of the day |
+
+Developers:
+| Name | Description |
+|------|-------------|
+| Mikey | Working on getting the JSON formatting correct for the save system. Preparing for user-testing today |
+| Daan D | Finishing up the technical design for the hunger-mechanic. Preparing for user-testing today |
+| Mitchel | Adding Simon's main-character animations. And also preparing for user-testing today |
+
+#### Standdown
+Artists:
+| Name | Description |
+|------|-------------|
+| Nym | Finished the sketch for the fishing animation |
+| Leanne | Continued with the second main-character idle animation |
+| Simon | Started with the second catching animation of the main-character |
+
+Developers:
+| Name | Description |
+|------|-------------|
+| Mikey | Saving and loading of the player's `Satiation`. And processing of the feedback from the first user-test |
+| Daan D | Did a user-test today, started with processing the feedback, and worked a little on the technical design for the hunger-mechanic |
+
+***
