@@ -206,9 +206,24 @@ This system has to:
 
 
 # Save and Load
+Author: Mikey Clarke  
+Created on: 17-04-2025  
+Last edited on: 22-04-2025  
+Last edited by: Mikey Clarke  
 
 ## Introduction
 Mobile games are very loose with their play time. Therefor, if you were to quit the game and lose all your progress, it wouldn't exactly be pleasant. Hence the need for saving and loading.
 
 ## Solution
-From the list of possible solutions for saving and loading, going for the basic file creation, encrypting and recalling would be the easiest, quickest, and efficient. 
+From the list of possible solutions for saving and loading, going for the basic file creation, and recalling of that data would be the quickest most consistent method available. 
+
+## Requirements
+This system has to:
+* Grab necessary data through the game
+* Save that data into a seperate file
+* Transcribe it through JSON
+* Recall the data
+* Set the recalled data in the game
+
+## Visual Sheet
+![Technical Design Save System](https://github.com/user-attachments/assets/5dd4db92-8b0f-4bc6-9d03-bf233a6f54d0)
