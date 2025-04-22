@@ -220,7 +220,7 @@ From the list of possible solutions for saving and loading, going for the basic 
 ### Additional Data Challange:
 Parsing simple Int, Bool, Float data is easy enough, but we had to parse the caught fish through as well. This was difficult due to the JSON conversion not liking Dictionaries very much.
 
-For parsing the fish data, getting all of the data to go through would simply be impossible, so instead we chose to use a Hashcode. Each fish would define their own unique Hashcode using Magic Keys, which would store what fish it was, and it's size:  
+For parsing the fish data, getting all of the data to go through would simply be impossible, so instead we chose to use a Hashcode. Each fish would define their own unique Hashcode using Magic Keys, which once defined, would be readable on load to revert any data stored on that fish:  
 ![image](https://github.com/user-attachments/assets/037bfe17-cf77-4175-bcb7-c3dc8edc4252)  
 
 ### JSON conversion
