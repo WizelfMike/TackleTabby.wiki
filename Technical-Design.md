@@ -217,10 +217,29 @@ Mobile games are very loose with their play time. Therefor, if you were to quit 
 ## Solution
 From the list of possible solutions for saving and loading, going for the basic file creation, and recalling of that data would be the quickest most consistent method available. 
 
+### Additional Data Challange:
+Parsing simple Int, Bool, Float data is easy enough, but we had to parse the caught fish through as well. This was difficult due to the JSON conversion not liking Dictionaries very much.
+
+For parsing the fish data, getting all of the data to go through would simply be impossible, so instead we chose to use a Hashcode. Each fish would define their own unique Hashcode using Magic Keys, which would store what fish it was, and it's size:  
+![image](https://github.com/user-attachments/assets/037bfe17-cf77-4175-bcb7-c3dc8edc4252)  
+
+### JSON conversion
+To have the data parse into the file in a uniform structure, we convert all the data through JSON before writing it all. All the data is thrown into a "Save Instance" which is then translated into a JSON string:
+![image](https://github.com/user-attachments/assets/703115dc-72e8-4e35-8685-8e2d639ce538)  
+
+
+<details>
+<summary>Once written into the file, it'll come out as a JSON String</summary>
+<br>
+{"SavedFishList":[{"FishType":{"FishName":"Largemouth Bass","MagicKey":"67e4cf2e6fe5d9a28c874d85566e95ec","Verify":"7622a8a916e6bff7dd096ca79d8dcde4"},"CaughtSize":17.0748},{"FishType":{"FishName":"Tuna","MagicKey":"cb27ae65c9318132d7faeaa23d7b83e4","Verify":"032f7246437c2fa33d53a53cf1b55513"},"CaughtSize":13.1625366},{"FishType":{"FishName":"Whale Shark","MagicKey":"84313259f58088b4c294c9969adeeed3","Verify":"3e4a0cb5fc1de24d6381cbb7c73f71c2"},"CaughtSize":401.9779},{"FishType":{"FishName":"Salmon","MagicKey":"98baa786289f293fc9745f598454f6b9","Verify":"a79fda257030ad741421d6c14c2ac04e"},"CaughtSize":29.2363758},{"FishType":{"FishName":"Moon Jelly","MagicKey":"4207d40066fb14d59cdb58d7853b3129","Verify":"34148a6fb5a98f0029d8f608f3d5143d"},"CaughtSize":10.9973726},{"FishType":{"FishName":"Turtle","MagicKey":"e07db87768f59db6383c5a073e4fe703","Verify":"9a60c49976e046eb81f563d339bf7a65"},"CaughtSize":28.0732117},{"FishType":{"FishName":"Cat Fish","MagicKey":"787dfb13b688b6b8897dbf7073b12c5e","Verify":"ba1a548882187ab03dab306a0d27a650"},"CaughtSize":15.0905256},{"FishType":{"FishName":"Axolotl","MagicKey":"7713339393f8b7ae7f110c45ffe6cd69","Verify":"b324df63526af71fcdf7f16a6922dc42"},"CaughtSize":7.22770166},{"FishType":{"FishName":"Moray Eel","MagicKey":"c3243ee8d1be5a5afa4061a87518f545","Verify":"746575a91f0716fb9e277142b1e0cbb6"},"CaughtSize":35.67572},{"FishType":{"FishName":"Koi Carp","MagicKey":"b41019de566e399728c02042630a9445","Verify":"4ca00cad581695a28fc4f08c05f3922e"},"CaughtSize":25.5295067}],"CaughtAmount":10,"SavedSatiationAmount":10}
+</details>
+
+
+
 ## Requirements
 This system has to:
 * Grab necessary data through the game
-* Save that data into a seperate file
+* Save that data into a separate file
 * Transcribe it through JSON
 * Recall the data
 * Set the recalled data in the game
