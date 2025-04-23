@@ -184,9 +184,9 @@ This system has to:
 ![encyclopedia VisualSheet](https://github.com/user-attachments/assets/7611a1d9-e0cd-4825-90fa-df289b3b0b03)
 
 # Hunger bar
-Author: Daan Dijkstra
+Author: Daan Dijkstra  
 Created on: 10-04-2025  
-Last edited on: 15-04-2025  
+Last edited on: 23-04-2025  
 Last edited by: Daan Dijkstra
 
 ## Introduction
@@ -203,7 +203,7 @@ This system has to:
 * Be able to call an event when the satiation amount is zero.
 
 ## Visual Design
-
+![VisualSheetHungerBar](https://github.com/user-attachments/assets/64fa8e39-6f25-4905-9704-771a65cd7495)
 
 # Save and Load
 Author: Mikey Clarke  
