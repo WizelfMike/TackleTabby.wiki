@@ -19,3 +19,6 @@ When a match occurs, the matched bait will disappear, and the lines above it wil
 # What happens when a fish is caught?
 When catching a fish, the cat will play an animation reeling in the fish. After that the cat will play an animation showing the player what fish it caught, and the fish will be added to an encyclopedia which records all the caught fish types and the biggest of that type that you’ve caught.  
 ![image](https://github.com/user-attachments/assets/a042e042-b653-4372-8a8d-f740f614e77b)
+
+# What is the encyclopedia?
+Every fish type caught by the player will be stored in the encyclopedia so the player is always able to look back at their fishing progress. The player is able to access the encyclopedia by clicking the button on the top left of their screen. 
