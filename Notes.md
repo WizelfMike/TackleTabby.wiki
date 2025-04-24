@@ -764,3 +764,37 @@ Developers:
 | Mitchel | Added the animated fish in the background, added a small sleep animation to the main character, added the catalogue menu title-plate, and added the small background to the catalogue opening button |
 
 ***
+
+### 23-04-2025
+#### Notes
+ - Charlotte, Dan, and Leanne are sick home
+
+#### Standup
+Artists:
+| Name | Description |
+|------|-------------|
+| Nym | Colouring in the main-character fishing animation |
+| Simon | Continuing with colouring in the Catching animation, and starting with the whale-shark specific catch animation |
+
+Developers:
+| Name | Description |
+|------|-------------|
+| Mikey | Helping with the powerpoint, doing preperations for user-tests, and looking into creating volume settings for in the game |
+| Daan D | Finishing up the techincal design for the hunger-bar, maybe adding some things to the functional design, and helping with the powerpoint |
+| Mitchel | Processing the feedback for the combo-progress animations pull-request, working on the powerpoint, and if the fishing animation is done; adding it to the game |
+
+#### Standdown
+Artists:
+| Name | Description |
+|------|-------------|
+| Nym | Finished the fishing animation of the main character |
+| Simon | Finished two variants of the catching animation: fish and trash, started with the whale-specific |
+
+Developers:
+| Name | Description |
+|------|-------------|
+| Mikey | Finished the settings menu so the player can change game volume |
+| Daan D | Finished the technical design for the hunger-bar, and continued with the tutorial highlighting of the catalogue and the hunger-bar |
+| Mitchel | Added the catching animations to the main-character, and worked on the powerpoint presentation |
+
+***
