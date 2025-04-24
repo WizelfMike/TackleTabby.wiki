@@ -726,3 +726,41 @@ Developers:
 | Mitchel | Helped Mikey with the saving of the catalogue progress |
 
 ***
+
+### 22-04-2025
+#### Notes
+ - Charlotte sick
+ - Dan went home earlier due to not feeling well
+
+#### Standup
+Artists:
+| Name | Description |
+|------|-------------|
+| Dan | Keeping documentation up to date, and adding background for the catalogue open-button |
+| Nym | Working on the fishing animation of main character |
+| Leanne | Working on the pop-up for losing, working on the powerpoint, and art documentation |
+| Simon | Working on the catching animation |
+
+Developers:
+| Name | Description |
+|------|-------------|
+| Mikey | Working on the win pop-up |
+| Daan D | Working on the highlight for the catalogue and hunger |
+| Mitchel | Adding the animations for the fish in the background, and adding the catch animation of the main character |
+
+#### Standdown
+Artists:
+| Name | Description |
+|------|-------------|
+| Nym | Worked on the lineart for the main-character fishing animation |
+| Leanne | Finished the lose pop-up art, started on the power-point |
+| Simon | Finished the lineart of the catch animations, started with the colouring of the animations |
+
+Developers:
+| Name | Description |
+|------|-------------|
+| Mikey | Finished the win-screen pop-up |
+| Daan D | Finished the core part of the highlighting of the catalogue and hunger-bar |
+| Mitchel | Added the animated fish in the background, added a small sleep animation to the main character, added the catalogue menu title-plate, and added the small background to the catalogue opening button |
+
+***
