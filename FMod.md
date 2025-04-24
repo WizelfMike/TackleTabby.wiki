@@ -1,25 +1,25 @@
 # FMod
-
+  
 ## What is FMOD?
 Fmod is an audio management software, plugin and framework used for adaptive audio in games. With the use of parameters, FMod can change audio on the fly, or just play audio, acting as a replacement for Unity's built in audio system. For this project, we're using [FMod Studio](https://www.fmod.com/download#) and the [FMod for Unity package](https://www.fmod.com/download#). 
-
+  
 ## FMod Studio basics
-
+  
 ### FMod Studio
 Fmod Studio is a DAW in which you define parameters and make events. It is separate from Unity, though the project's FMod user can link Unity with FMod for easier testing (This is discouraged as it can cause merge conflicts). 
 Since FMod studio is it's own program in of itself, I recommend you follow the official tutorial video series if you wish to use it. It can be found [here](https://youtube.com/playlist?list=PLp4vT3ssm5SUgEJpDeA0Nb-1BKGxnDu2m&si=5ejjJjDjpDIbOcGL)
 > [!WARNING]  
 > In Unity, the FMod package has an option to change it's build path. By default, it will choose "FMod Studio". This will cause issues with revision control, so change it to "Multiple Builds", and change the directory to the FMod builds in your Unity asset directory.
-
+  
 ### FMod terms
 * **Events**: Are used in the engine to play audio. 
 * **Oneshot**: A oneshot is an instance of audio that plays an event off once, or till loop, and then destroys itself. Basically a temporary instance. 
 * **Instance**: An instance of FMod audio. It will play until either the audio is complete, or when it is told to stop in a script. 
 * **Parameter**: A variable used to change FMod audio in some way. Can be changed in code. 
 * **Busses**: Audio Busses group events together to change that group's audio.
-
+  
 ### Fmod Cheat Sheet
-
+  
 #### Playing a Oneshot
 To play a single instance of an FMod event, you need to call a "Oneshot". This does not need further referencing so it can be thrown really anywhere. 
 >```C#
@@ -36,7 +36,7 @@ Inside of the PlayOneShot, the parameter is a string of the directory path for t
 * Going to the event browser in Unity and clicking on "Get Full Path:
 
 ![image](https://github.com/user-attachments/assets/bbc12563-840b-4528-b20c-0f75234525f7)
-
+  
 #### Loading The Samples:
 Calling Oneshots for the first time instantiates FMod. This can cause a lag spike depending on the machine, and especially in the Unity Editor. 
 To remedy this, you can add this line of code to your Audio Handler's start method:
@@ -46,7 +46,7 @@ To remedy this, you can add this line of code to your Audio Handler's start meth
 >    FMODUnity.RuntimeManager.WaitForAllSampleLoading();    
 >}
 >```
-
+  
 #### Defining an FMod instance
 Instances are a bit more permanent. It's easier to edit any parameters on them and they're less likely to be lost than a OneShot. First you must define an Instance as a variable. 
 >```C#
@@ -67,7 +67,7 @@ Stopping an instance can be tricky. You need to actually define how to stop the 
 >```C#
 >_exampleInstance.stop(FMOD.Studio.STOP_MODE.IMMEDIATE);
 >```
-
+  
 #### Editing a parameter
 Editing a parameter is highly encouraged to only do to an FMod instance. Here's the line to edit an Instance's parameter
 >```C#
@@ -77,7 +77,7 @@ Here, the "ParameterName" should be replaced with the Parameter name you want to
 >```C#
 >_exampleInstance.setParameterByName("Angry", 1);
 >```
-
+  
 #### FMOD Bus Control
 To change set up FMOD Audio busses, you first make a global variable of an FMOD bus, then set it to the file path of the FMOD bus in FMOD Studio.
 >```C#
