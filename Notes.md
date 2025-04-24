@@ -798,3 +798,40 @@ Developers:
 | Mitchel | Added the catching animations to the main-character, and worked on the powerpoint presentation |
 
 ***
+
+### 24-04-2025
+#### Notes
+ - Simon and Nym later at school due to appointment
+ - Dan still sick
+
+#### Standup
+Artists:
+| Name | Description |
+|------|-------------|
+| Charlotte | Exported the environment/background animations for the tree, water, and clouds |
+| Leanne | Working on art documentation, and working on the powerpoint presentation |
+
+Developers:
+| Name | Description |
+|------|-------------|
+| Mikey | Checking if user-test forms are correct, conducting user-tests, and working on the powerpoint presentation |
+| Daan D | Working on the powerpoint presentation, and conducting user-tests |
+| Mitchel | Adding the main-character fishing animation, taking over the daily notes to GitHub, and working on the powerpoint |
+
+#### Standdown
+Artists:
+| Name | Description |
+|------|-------------|
+| Charlotte | Worked on documentation, and exported the environment animations/art |
+| Nym | Correctly exported the main-character fishing animations, and worked on documentation |
+| Leanne | Worked on the powerpoint presentation and on art documentation |
+| Simon | Worked on the powerpoint presentation |
+
+Developers:
+| Name | Description |
+|------|-------------|
+| Mikey | Added info about audio-busses to the FMod wiki, and conducted user-tests |
+| Daan D | Finished the tutorial highlighting of the catalogue and the hunger-bar, and conducted user-tests |
+| Mitchel | Added the main-character fishing animation, and worked on the powerpoint presentation |
+
+*** 
