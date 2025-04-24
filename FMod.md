@@ -16,6 +16,7 @@ Since FMod studio is it's own program in of itself, I recommend you follow the o
 * **Oneshot**: A oneshot is an instance of audio that plays an event off once, or till loop, and then destroys itself. Basically a temporary instance. 
 * **Instance**: An instance of FMod audio. It will play until either the audio is complete, or when it is told to stop in a script. 
 * **Parameter**: A variable used to change FMod audio in some way. Can be changed in code. 
+* **Busses**: Audio Busses group events together to change that group's audio.
 
 ### Fmod Cheat Sheet
 
@@ -75,4 +76,32 @@ Editing a parameter is highly encouraged to only do to an FMod instance. Here's 
 Here, the "ParameterName" should be replaced with the Parameter name you want to edit. parameter_value is the given value. So if you need to set a parameter called "Angry" from 0 - 1 to change the music's state, you'd put in:
 >```C#
 >_exampleInstance.setParameterByName("Angry", 1);
+>```
+
+#### FMOD Bus Control
+To change set up FMOD Audio busses, you first make a global variable of an FMOD bus, then set it to the file path of the FMOD bus in FMOD Studio.
+>```C#
+>private FMOD.Studio.Bus _masterBus;
+>
+>private void Start()
+>{
+>    _masterBus = FMODUnity.RuntimeManager.GetBus("bus:/Master");
+>} 
+>```
+  
+The file path can be gotten by copying said path in studio. Simply go to Window -> Mixer. You can find the busses and the bus groups there, then right click the bus in the group hierarchy:  
+  
+![image](https://github.com/user-attachments/assets/5e0989ea-1f50-43e8-8513-a372e81bf316)
+  
+  
+To actually change the audio, there's a function that changes the volume level. You can have anything effect it, here I have a function that sets the volume to the function parameter:  
+  
+>```C#
+>
+>private void SetMasterVolume(float volume)
+>{
+>    MasterVolume = volume; //MasterVolume is a global float variable that's meant to be the default volume level
+>
+>    _masterBus.setVolume(MasterBus)
+>}
 >```
