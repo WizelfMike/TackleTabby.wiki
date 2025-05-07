@@ -15,3 +15,4 @@
 | [US 32.](https://trello.com/c/pf6QvT4q/177-us-32-als-speler-wil-ik-een-cookbook-om-direct-te-kunnen-zien-wat-ik-allemaal-kan-vangen-na-het-maken-van-de-eerste-match) | Created | Created after feedback from sprint-review |
 | [US 33.](https://trello.com/c/GIZjTgOy/178-us-33-als-speler-wil-ik-dat-het-duidelijker-is-waar-ik-naar-toe-moet-werken-en-waarom-ik-gewonnen-heb) | Created | Created after feedback from sprint-review |
 | [US 34.](https://trello.com/c/fLxl8PF7/180-us-34-als-speler-wil-ik-dat-pas-wanneer-de-vang-animatie-af-is-ik-de-pop-up-krijg-en-dat-de-zwaartekracht-sterker-is) | Created | Created after feedback from sprint-review |
+| [US 35.](https://trello.com/c/WSgdj8tj/184-us-35-als-speler-wil-ik-dat-de-zwaartekracht-wat-sterker-is-zodat-de-blokken-in-het-speelveld-wat-sneller-vallen) | Created | Created after feedback from sprint-review | 
