@@ -248,3 +248,22 @@ This system has to:
 ![Technical Design Save System](https://github.com/user-attachments/assets/5dd4db92-8b0f-4bc6-9d03-bf233a6f54d0)
 
 # Cookbook
+## Introduction
+Most mobile match-3 games tell the player which matches to make to get/achieve a specific item or object. This is a so-called `Cookbook`.
+
+## What we need
+Since it's slightly different per game on how a cookbook works, I'll also describe what we need for it to be useful.
+Our game is built around catching fish through creating combinations with different bait-matches. Say for example: you create a match with shrimp, and then you create a match with grub; this combo will result in you catching a Whale-shark.  
+We want to show the player that when he creates a match with the shrimp, what other matches he needs to create to catch the Whale-shark:  
+![Unity_NVtNEzmLdp](https://github.com/user-attachments/assets/63387ea4-791f-4761-895b-7a5b309bc15b)
+
+## Knowledge
+The player also has a progress in the encyclopedia. This progress is used in deciding when to show the image of the fish or bait coloured of blacked out:  
+Without knowledge:  
+![Unity_uG5OirMb6d](https://github.com/user-attachments/assets/2b2cff8b-cca8-4a10-bdb7-77b017cf2b71)  
+With prior knowledge:  
+![Unity_NVtNEzmLdp](https://github.com/user-attachments/assets/63387ea4-791f-4761-895b-7a5b309bc15b)  
+For the player to gain knowledge, all they have to do is catch a fish. After catching that fish, it'll show up coloured in the cookbook, as well as the bait required will from now on show coloured.
+
+## Cookbook in action
+![Unity_sZWuknG7A2](https://github.com/user-attachments/assets/00fd62a3-cae2-4e76-8ad3-d15f08b7705f)  
