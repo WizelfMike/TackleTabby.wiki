@@ -100,7 +100,7 @@ public int PropertyInt=> 1;
 [HideInInspector]
 public int nonSerialisedFieldInt;
 
-private int _myPrivateInt
+private int _myPrivateInt;
 
 private void MyFunction()
 {
