@@ -48,7 +48,7 @@ non serialisefield name in camel-case
 public int myInt;
 ```
 
-* private function names must have an underscore in front of it
+* private variable names must have an underscore in front of it
 
 private name with underscore
 ```C#
