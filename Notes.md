@@ -834,4 +834,50 @@ Developers:
 | Daan D | Finished the tutorial highlighting of the catalogue and the hunger-bar, and conducted user-tests |
 | Mitchel | Added the main-character fishing animation, and worked on the powerpoint presentation |
 
-*** 
+***
+
+### 07-05-2025
+#### Artists
+ - Creating a weekly schedule for week 1, 2, and 3 of the sprint.
+ - Working on art documentation
+
+#### Developers
+ - SCRUM
+ - Helping with the weekly schedule.
+
+***
+
+### 08-05-2025
+#### Notes
+ - Leanne, Charlotte, and Nym are sick today.
+ - Dan got delayed by public transport.
+ - Simon has Dutch final exams today.
+
+#### Standup
+Artists:
+| Name | Description |
+|------|-------------|
+| Simon | Working on the catch animation for specifically the whale-shark. |
+
+Developers:
+| Name | Description |
+|------|-------------|
+| Mikey | Experimenting with the gravity value of the playing field, and working with the other developers on bringing the user-test documentation together on GitHub |
+| Daan D | Working on making the tutorials a bit more explicit in what the goal for the player is, and helping with user-test documentation |
+| Mitchel | Helping with the user-test documentation, and working on the cookbook mechanic |
+
+#### Standdown
+Artists:
+| Name | Description |
+|------|-------------|
+| Dan | Worked on art documentation |
+| Simon | Prepared for the Dutch final exam |
+
+Developers:
+| Name | Description |
+|------|-------------|
+| Mikey | Experimented with the gravity values, and got to a new standard |
+| Daan D | Put the user-test videos on GitHub and started with putting the answers and conclusions on too, tested the new cookbook and gravity, and helped Mitchel in fixing a de-synchronization bug |
+| Mitchel | Created the cookbook mechanic, and fixed a de-synchronization bug in the combo-progress UI |
+
+***
