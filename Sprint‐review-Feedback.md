@@ -14,3 +14,18 @@
 
 ## Feedback we had for ourselves
  - Spelling mistakes in the presentation: we will be checking ourselves more rigorous on them.
+
+***
+
+# Sprint-review 25-04-2025
+The client's feedback on what we did during the second sprint:
+| Feedback | Applying of feedback |
+|----------|----------------------|
+| Enthusiastic about the hunger-bar, this was an idea of the client for a lose condition. As an example they gave the idea of a hunger mechanic, once run out the player loses. | - |
+| When the player catches a fish, a pop-up with the caught fish immediately shows up in screen during the catching animation still playing. This is too quick | The client gave an example of what happens in games like `Legend of Zelda` or `Animal Crossing`, so we made the pop-up show at the end of the catching animation: [`US 34.`](https://trello.com/c/fLxl8PF7/180-us-34-als-speler-wil-ik-dat-pas-wanneer-de-vang-animatie-af-is-ik-de-pop-up-krijg-10) |
+| It wasn't very clear that the goal of the player is to complete the catalogue | We created [`US 33.`](https://trello.com/c/GIZjTgOy/178-us-33-als-speler-wil-ik-dat-het-duidelijker-is-waar-ik-naar-toe-moet-werken-en-waarom-ik-gewonnen-heb-20) for this purpose. We're going to make this more explicit in the initial tutorial, and explain in the win-screen that the player won by completing the catalogue |
+| How things in the game come together, doesn't feel perfect yet | The client stated that in the UI, things don't feel as connected as they like. This is covered by [`US 31.`](https://trello.com/c/Z4ersFUl/176-us-31-als-speler-wil-ik-dat-er-een-betere-connectie-is-tussen-het-maken-van-matches-in-het-speelveld-en-de-ui-voor-het-weergeven) and should make it so that creating a match feels connected to the UI part showing the progress of the current combo |
+| Instead of the `cookbook` idea now being covered by the catalogue, have something in screen that's like a shopping list: something that shows which matches to further make to catch a certain fish | This `cookbook` idea is taken up with [`US 32.`](https://trello.com/c/pf6QvT4q/177-us-32-als-speler-wil-ik-een-cookbook-om-direct-te-kunnen-zien-wat-ik-allemaal-kan-vangen-na-het-maken-van-de-eerste-match-40) and should show with which match to catch which fish |
+| It's not very clear that bait can be moved to one's desire and that it's not blocked by the usual need for it to create a match upon moving | The client gave an idea on solving this issue through a hint/tutorial on screen, but we currently don't exactly know how to clearly convey that to the player |
+
+The client told us to focus on UX, and specifically translating the player's interaction with the game to reactive - connected - UI. And as such, this will mostly be the theme of this - the 3<sup>rd</sup> and last - sprint.
