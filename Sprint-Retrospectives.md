@@ -43,3 +43,23 @@
 | Planning | <ul><li>We need to keep to a realistic planning</li></ul> |
 
 ***
+
+# Retrospective sprint 2, 25-04-2025
+
+| Feedback | Applying of feedback |
+|----------|----------------------|
+| Giving feedback on art went well at first, but later diminished in quality | <ul><li>Ask for immediate feedback when you post your work</li><li>Give constructive feedback</li><li>Keep asking if the feedback is not constructive</li><li>Adhered well to our previous feedback points  </li></ul> |
+|||
+| Communication | <ul><li>Focus a little more on notify other team members when you leave for a bit</li><li>Communication between developers and artist went extraordinary</li></ul>
+|||
+| Volume of voice | <ul><li>Try to be a little more quiet when speaking</li><li>Keep each other in check</li></ul> | 
+|||
+| Working pace | <ul><li>High working pace</li><li>Did a good job</li></ul> |
+|||
+| Planning | <ul><li>We finished everything that we wanted to finish this sprint</li><li>We were even ahead of schedule</li></ul> |
+|||
+| Team work | <ul><li>The collaboration between the artists and developers went well</li><li>The team's ambiance is really nice</li></ul> |
+|||
+| Delivery | <ul><li>We had good results</li><li>Many animations were fully finished</li><li>Fun playable game</li></ul> |
+
+With most things all we have to do is continue with what we're doing right now. With the other things, we need to tweak our approach to keep each other in check. Take for example: volume of voice.
