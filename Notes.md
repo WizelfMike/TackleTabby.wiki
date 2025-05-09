@@ -836,6 +836,7 @@ Developers:
 
 ***
 
+## Sprint 3
 ### 07-05-2025
 #### Artists
  - Creating a weekly schedule for week 1, 2, and 3 of the sprint.
