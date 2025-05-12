@@ -65,4 +65,4 @@ https://github.com/user-attachments/assets/1599a183-0eb5-412f-8173-3d70cdcc81b4
 
 ## Our changes based on the feedback.
 * Based off the feedback about the unresponsive and slow feel of the game. We didn't change anything cause this was caused by the usertest being done with unity remote instead of a build for the screen recording.
-* Based off the feedback about the unclearness of catching especially the first fish. We added a sort of grocery list that display's after you make one match to show what other matches you can make to catch a fish. When the second match is made the list goes away again and pops back op after you make one match again.
+* Based off the feedback indicating that the process of catching a fish is unclear, we added a suggestions list. When a match is made, it will display valid possible combinations the player could make to catch a fish. This way, the player is not left in the dark about the mechanic, and make it easier to circumvent the situation presented in this user test where the player never even catches a fish to get the ball rolling.
