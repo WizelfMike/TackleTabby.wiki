@@ -70,5 +70,8 @@ https://github.com/user-attachments/assets/1599a183-0eb5-412f-8173-3d70cdcc81b4
 * Based off the feedback about the unresponsive and slow feel of the game. We didn't change anything cause this was caused by the usertest being done with unity remote instead of a build for the screen recording.
 * Based off the feedback indicating that the process of catching a fish is unclear, we added a suggestions list. When a match is made, it will display valid possible combinations the player could make to catch a fish. This way, the player is not left in the dark about the mechanic, and make it easier to circumvent the situation presented in this user test where the player never even catches a fish to get the ball rolling.
 
-## Trello Userstories  
-- [Userstory](https://trello.com/c/pf6QvT4q/177-us-32-als-speler-wil-ik-een-cookbook-om-direct-te-kunnen-zien-wat-ik-allemaal-kan-vangen-na-het-maken-van-de-eerste-match-40)
+## Trello Userstory
+[Userstory](https://trello.com/c/pf6QvT4q/177-us-32-als-speler-wil-ik-een-cookbook-om-direct-te-kunnen-zien-wat-ik-allemaal-kan-vangen-na-het-maken-van-de-eerste-match-40)
+
+## Technical Design
+[technical design](https://github.com/WizelfMike/TackleTabby/wiki/Technical-Design#cookbook)
