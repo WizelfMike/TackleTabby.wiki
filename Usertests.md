@@ -21,6 +21,9 @@ https://github.com/user-attachments/assets/78456984-acb8-4e58-8e9a-451a8e7ddf85
 * Based off the feedback about the unclear catalogue. We added a tutorial popup for the catalogue that triggers after the player catches a fish.
 * Based off the feedback about the unclear hungerbar. We added a tutorial popup for the hungerbar that triggers after the player catches trash.
 
+## Trello Userstories  
+ - [Userstory](https://trello.com/c/OzoOsz9a/160-us-30-als-speler-wil-ik-een-highlight-instructie-over-verschillende-mechanics-in-de-game-tijdens-het-spelen-zodat-ik-weet-wat-al)
+
 # Usertest2
 https://github.com/user-attachments/assets/81097b8e-d9fe-4ba1-a93a-be77ca77aaa9
 
@@ -66,3 +69,6 @@ https://github.com/user-attachments/assets/1599a183-0eb5-412f-8173-3d70cdcc81b4
 ## Our changes based on the feedback.
 * Based off the feedback about the unresponsive and slow feel of the game. We didn't change anything cause this was caused by the usertest being done with unity remote instead of a build for the screen recording.
 * Based off the feedback indicating that the process of catching a fish is unclear, we added a suggestions list. When a match is made, it will display valid possible combinations the player could make to catch a fish. This way, the player is not left in the dark about the mechanic, and make it easier to circumvent the situation presented in this user test where the player never even catches a fish to get the ball rolling.
+
+## Trello Userstories  
+- [Userstory](https://trello.com/c/pf6QvT4q/177-us-32-als-speler-wil-ik-een-cookbook-om-direct-te-kunnen-zien-wat-ik-allemaal-kan-vangen-na-het-maken-van-de-eerste-match-40)
