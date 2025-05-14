@@ -25,3 +25,19 @@ Every fish type caught by the player will be stored in the catalogue so the play
 ![image](https://github.com/user-attachments/assets/908609c5-a28a-4116-83c1-3fa184143a10)  
 The info displayed in the catalogue is which fishes the player has already caught, which combination of bait it took to catch that fish, and the size of the fish that the player caught.  
 ![image](https://github.com/user-attachments/assets/f419b88b-b4a7-450c-a361-ddbb4d22acd1)  
+
+# What is the cookbook
+The cookbook functions as a hint to the player when creating matches. It tells the player - when the first match in the combo is created - what other match to make if the player wants to catch a specific fish.  
+![image](https://github.com/user-attachments/assets/bbef5d87-4af6-46d5-ba52-82c16eb4e2e3)  
+Say the player starts their combo by creating a match with worms:  
+![image](https://github.com/user-attachments/assets/b883bcdd-a84a-4aa8-a6dd-0882479cbfd0)  
+The cookbook will now show the player which fishes can be caught from this point:  
+![image](https://github.com/user-attachments/assets/921ce2b7-c39a-47eb-a418-f38042d86293)  
+Now when the player creates a match of grub, they catch a turtle. As is shown for the catalogue entry of the turtle:  
+![image](https://github.com/user-attachments/assets/2945d618-c7ca-47cc-82c8-003782f9a419)  
+The cookbook will also respect the progress made by the player in the catalogue. Meaning that when the player hasn't caught a specific fish yet, it'll show the sprite in full black - instead of coloured:  
+![image](https://github.com/user-attachments/assets/0ac24c86-2209-4a5c-b328-d493ec8cc290)  
+The same rule applies to when a type of bait hasn't been used yet:  
+![image](https://github.com/user-attachments/assets/981c86e2-73b8-42fb-a0ed-0bd0d846898e)  
+In the image above, the player can still clearly make out which type of bait to use - we didn't want to make it too difficult - but the fact it's not coloured in implies that the bait-type is yet to be used by the player to catch a fish. So after catching the turtle in the above situation, from then on will both the turtle and the grub be coloured in and not slightly obscured from the player.
+
