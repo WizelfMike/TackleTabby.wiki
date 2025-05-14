@@ -1,9 +1,9 @@
 # Introduction
 
-## Premise:
+## Premise  
 Tackle Tabby is a match 3 collectathon puzzle game where you play as a cat, Michael, fishing in a lake. To win the game, the player must catch different types of fish to fill a catalogue. If you run out of hunger, which depletes whenever you complete a bait combo, the Michael will go back home. 
 
-## Gameplay Loop:
+## Gameplay Loop  
 The play board consists of different bait types. From grubs, shrimp and even bread. To use a bait type, you must match 3 of them on the board. Once matched, it will be added to your combo queue. If two bait combinations are in the combo queue, you will catch fish, if the combination would result in a fish, or trash, if the combination would not result in a fish. Fish gives you hunger back, and trash depletes it. 
 
 # What is a match-3 game?
