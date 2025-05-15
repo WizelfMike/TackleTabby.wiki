@@ -920,3 +920,41 @@ Developers:
 | Mitchel | Made the play-field and the combo progress UI feel more connected |
 
 ***
+
+### 13-05-2025
+#### Notes
+ - Dan is still sick
+ - Charlotte is sick
+ - Leanne has an appointment at the dentist
+ - Simon English exams at 14:00
+
+#### Standup
+Artists:
+| Name | Description |
+|------|-------------|
+| Nym | Continuing on the sketch of the walk-away animation |
+| Simon | Finishing up the whale-shark specific catch animation |
+
+Developers:
+| Name | Description |
+|------|-------------|
+| Mikey | Continuing with the lose-screen |
+| Daan D | Finishing up the wiki-page for the user-tests |
+| Mitchel | Helping where necessary |
+
+#### Standdown
+Artists:
+| Name | Description |
+|------|-------------|
+| Nym | Worked on the sketch for the walk-away animation |
+| Simon | Started with colouring in the whale-shark specific animation |
+| Leanne | Worked on art documentation |
+
+Developers:
+| Name | Description |
+|------|-------------|
+| Mikey | Finished the practical functionality of the lose logic/screen |
+| Daan D | Finished up the user-test wiki page on GitHub |
+| Mitchel | Helped Mikey a small bit with the lose functionality |
+
+***
