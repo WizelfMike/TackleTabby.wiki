@@ -1,7 +1,7 @@
 ## Links: 
 [Trello](https://trello.com/b/QOF7UlZb/team-8-azerion)
 
-### Roles:
+### Roles of note:
 
 | Role  | Name |
 | ------------- | ------------- |
