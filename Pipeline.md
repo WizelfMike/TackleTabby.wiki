@@ -37,3 +37,7 @@
 * Clip Studio Paint
 * Fire Alpaca
 <p>Across all the different software, artists are to use similar brushes to keep the end products consistent.</p>
+
+#### General Software:
+* FMOD Studio
+* FL Studio
