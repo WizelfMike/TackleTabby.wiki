@@ -958,3 +958,39 @@ Developers:
 | Mitchel | Helped Mikey a small bit with the lose functionality |
 
 ***
+
+### 14-05-2025
+#### Notes
+ - Both Leanne and Simon have an appointment today, so they won't be present
+
+#### Standup
+Artists:
+| Name | Description |
+|------|-------------|
+| Charlotte | Starting with a bucket as a small addition to the game |
+| Nym | Continuing with the walking away animation |
+| Dan | Working on art documentation |
+
+Developers:
+| Name | Description |
+|------|-------------|
+| Mikey | Maybe looking into adding some more audio effects, and revisiting the functional design page on GitHub |
+| Daan D | Adding to the existing tutorials: adding one for the cookbook, also taking a look at the functional design |
+| Mitchel | Trying to make the catalogue-goal a little more clear in both the tutorial and win-screen, and adding the cookbook to the functional design |
+
+#### Standdown
+Artists:
+| Name | Description |
+|------|-------------|
+| Charlotte | Made a sketch for the bucket |
+| Nym | Continued with the walking away animation |
+| Dan | Worked on their art documentation |
+
+Developers:
+| Name | Description |
+|------|-------------|
+| Mikey | Revisited the introduction of our functional design on GitHub |
+| Daan D | Almost finished the tutorial for the cookbook |
+| Mitchel | Added the cookbook to the functional design, made the goal for the catalogue more explicit in the tutorial and win-screen, fixed a bug of the caught-pop-up that could soft-lock the player |
+
+***
