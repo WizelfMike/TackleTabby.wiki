@@ -882,3 +882,36 @@ Developers:
 | Mitchel | Created the cookbook mechanic, and fixed a de-synchronization bug in the combo-progress UI |
 
 ***
+
+### 12-05-2025
+#### Notes
+ - Dan is sick at home
+
+#### Standup
+Artists:
+| Name | Description |
+|------|-------------|
+| Charlotte | Working on art documentation |
+| Nym | Working on the main-character's walking away animation |
+| Leanne | Working on art documentation and artwork for the app icon |
+| Simon | Working on the line-art for the whale-shark specific catch animation |
+
+Developers:
+| Name | Description |
+|------|-------------|
+| Mikey | Working on the lose logic/functionality plus the pop-up |
+| Daan D | Updating the wiki with the user-tests data, and adding on to the game tutorial |
+| Mitchel | Increasing the experience around translating player interaction into the game's UI |
+
+#### Standdown
+Artists:
+| Name | Description |
+|------|-------------|
+| Charlotte | Updated her documentation |
+| Nym | Started with a sketch for the walk-away animation |
+| Leanne | Worked on her documentation |
+| Simon | Finished the lineart of the whale-shark specific animation |
+
+Developers:
+| Name | Description |
+|------|-------------|
