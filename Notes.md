@@ -915,3 +915,8 @@ Artists:
 Developers:
 | Name | Description |
 |------|-------------|
+| Mikey | Helped Daan with documentation of the user-tests, and started with the lose logic |
+| Daan D | Started on the wiki of the user-tests |
+| Mitchel | Made the play-field and the combo progress UI feel more connected |
+
+***
