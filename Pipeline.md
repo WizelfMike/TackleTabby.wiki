@@ -1,6 +1,18 @@
 ## Links: 
 [Trello](https://trello.com/b/QOF7UlZb/team-8-azerion)
 
+### Developers:  
+- Mitchel Vonk
+- Daan Dijkstra
+- Mikey Clarke
+
+### Artists:
+- Leanne Vergouw
+- Dan Piet
+- Nym Jonk
+- Simon Doggen
+- Charlotte Klinge
+
 ### Roles of note:
 
 | Role  | Name |
