@@ -994,3 +994,39 @@ Developers:
 | Mitchel | Added the cookbook to the functional design, made the goal for the catalogue more explicit in the tutorial and win-screen, fixed a bug of the caught-pop-up that could soft-lock the player |
 
 ***
+
+### 15-05-2025
+#### Notes
+ - Charlotte is sick at home.
+ - Dan has a docter's appointment today.
+ - Leanne and Simon are delayed by public transport.
+
+#### Standup
+Artists:
+| Name | Description |
+|------|-------------|
+| Nym | Finishing up the sketch for the main-character's walk-away animation |
+
+Developers:
+| Name | Description |
+|------|-------------|
+| Mikey | Merging the lose-functionality with develop, taking a look at the functional-design |
+| Daan D | Finishing up the tutorial for the cookbook, and taking a look at the functional-design |
+| Mitchel | Copying over the daily-notes to GitHub, and maybe helping Mikey with an interesting merge-conflict |
+
+#### Standdown
+Artists:
+| Name | Description |
+|------|-------------|
+| Nym | Almost done with the sketch of the walk-away animation |
+| Leanne | Worked on art documentation |
+| Simon | Finished the whale-shark specific catch-animation |
+
+Developers:
+| Name | Description |
+|------|-------------|
+| Mikey | Lose functionality is now merged with develop |
+| Daan D | Finished up the tutorial for the cookbook |
+| Mitchel | Copied over the daily-notes to GitHub, and helped Mikey with the merge-conflict |
+
+***
