@@ -7,22 +7,22 @@ Tackle Tabby is a match 3 collectathon puzzle game where you play as a cat, Mich
 The play board consists of different bait types. From grubs, shrimp and even bread. To use a bait type, you must match 3 of them on the board. Once matched, it will be added to your combo queue. If two bait combinations are in the combo queue, you will catch fish, if the combination would result in a fish, or trash, if the combination would not result in a fish. Fish gives you hunger back, and trash depletes it. 
 
 # What is a match-3 game?
-The match 3 part of the game could be on a square field which is for example 8*8. The objects in the grid are represented by common fishing bait. You may move the bait to any horizontally / vertically adjacent grid position. If it doesn’t create a match of three or more with other adjacent objects, it will be moved back to its original position.  
+The match 3 part of the game could be on a square field which is 5*5. The objects in the grid are represented by common fishing bait. You may move the bait to any horizontally / vertically adjacent grid position. If it doesn’t create a match of three or more with other adjacent objects, the baits will stay in the positions you swapped them to and won't create a match.
+
+# What is a match?
+A match is when you line up 3 or more of the same type of bait in a straight line vertically or horizontally. These matches can be created by the player moving bait in a spot where it will cause a match to happen. Another possibility for matches to form is by the pieces falling as a result of the empty space formed when the player has made a match.  
+![image](https://github.com/user-attachments/assets/3079f599-613b-44e8-b7c3-a8b6dea16869) 
 
 # What is the goal of matching the bait?
 When a match is created it will start a combo with the maximum amount of two matches. When a combo is completed, the cat catches something depending on what the combo consists of.  
 ![image](https://github.com/user-attachments/assets/ef0673d3-c0db-4b75-8fd9-dff00ed23ec9)  
-
-# What is a match?
-A match is when you line up 3 or more of the same type of bait in a straight line vertically or horizontally. These matches can be created by the player moving bait in a spot where it will cause a match to happen. Another possibility for matches to form is by the pieces falling as a result of the empty space formed when the player has made a match.  
-![image](https://github.com/user-attachments/assets/3079f599-613b-44e8-b7c3-a8b6dea16869)  
-
+ 
 # What are the results of a match?
 When a match occurs, the matched bait will disappear, and the lines above it will fall down, filling the grid to full. A complete match will update the combo in the UI with the matched bait type, showing the player what their combo consists of.  
 ![image](https://github.com/user-attachments/assets/74055e9f-4c2d-4dcc-9122-87b1c52ffab4)  
 
 # What happens when a fish is caught?
-When catching a fish, the cat will play an animation reeling in the fish. After that the cat will play an animation showing the player what fish it caught, and the fish will be added to an encyclopedia which records all the caught fish types and the biggest of that type that you’ve caught.  
+When catching a fish, the cat will play an animation reeling in the fish. After that the cat will play an animation showing the player what fish it caught, and the fish will be added to the catalogue which records all the caught fish types and the biggest of that type that you’ve caught.  
 ![image](https://github.com/user-attachments/assets/a042e042-b653-4372-8a8d-f740f614e77b)
 
 # What is the catalogue?
