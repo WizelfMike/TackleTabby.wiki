@@ -1030,3 +1030,18 @@ Developers:
 | Mitchel | Copied over the daily-notes to GitHub, and helped Mikey with the merge-conflict |
 
 ***
+
+### 19-05-2025
+#### Standup
+Artists:
+| Name | Description |
+|------|-------------|
+| Charlotte | Tweaking the tree-sway animation a tiny bit, and finishing up Michael's bucket |
+| Dan | Working on art documentation |
+| Nym | Working on the lineart of Michael's walk-away animation |
+| Leanne | Working on art documentation |
+| Simon | Working on art documentation, and the app-icon |
+
+Developers:
+| Name | Description |
+|------|-------------|
