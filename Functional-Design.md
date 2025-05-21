@@ -48,8 +48,15 @@ In the image above, the player can still clearly make out which type of bait to 
 
 # How do you win?
 You win when you've caught all the different types of fishes at least once. When you win you will get a screen popup telling that you've completed the catalogue and have thus won the game. After you click the comfirm button you can still keep playing the game.  
+
+[Possible edit:]
+To win the game, you must have completed the catalogue without having run out of hunger completely. Once the catalogue is full, with the last fish caught, the game will tell you that you've won! You can then still continue to play afterwards.  
+
 ![image](https://github.com/user-attachments/assets/91967992-8656-4d66-b0f4-08eb18462585)
 
 # How do you lose?
 You lose when you've fully depleted your hungerbar. When you lose Michael will walk away and then you will get a screen popup telling you that you've depleted your hunger and heve thus lost the game. After you click the comfirm button you will be send back to the main menu with your save data wiped so you can start again.  
+
+[Possible edit:]  
+When the hunger bar reaches zero, Michael, the cat, will get up and leave. This will signify that he has gotten too hungry, and that you have lost. Once he's gone, a screen will tell you that you have lost. The only option that remains is one that wipes the saved data and sends you back to the main menu.  
 ![image](https://github.com/user-attachments/assets/16d4228e-9334-47fa-b53f-4bd286e61e22)
