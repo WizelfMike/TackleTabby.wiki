@@ -46,3 +46,10 @@ The same rule applies to when a type of bait hasn't been used yet:
 ![image](https://github.com/user-attachments/assets/981c86e2-73b8-42fb-a0ed-0bd0d846898e)  
 In the image above, the player can still clearly make out which type of bait to use - we didn't want to make it too difficult - but the fact it's not coloured in implies that the bait-type is yet to be used by the player to catch a fish. So after catching the turtle in the above situation, from then on will both the turtle and the grub be coloured in and not slightly obscured from the player.
 
+# How do you win?
+You win when you've caught all the different types of fishes at least once. When you win you will get a screen popup telling that you've completed the catalogue and have thus won the game. After you click the comfirm button you can still keep playing the game.  
+![image](https://github.com/user-attachments/assets/91967992-8656-4d66-b0f4-08eb18462585)
+
+# How do you lose?
+You lose when you've fully depleted your hungerbar. When you lose Michael will walk away and then you will get a screen popup telling you that you've depleted your hunger and heve thus lost the game. After you click the comfirm button you will be send back to the main menu with your save data wiped so you can start again.  
+![image](https://github.com/user-attachments/assets/16d4228e-9334-47fa-b53f-4bd286e61e22)
