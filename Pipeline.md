@@ -39,5 +39,5 @@
 <p>Across all the different software, artists are to use similar brushes to keep the end products consistent.</p>
 
 #### General Software:
-* FMOD Studio
+* FMOD Studio 2.02.25
 * FL Studio
