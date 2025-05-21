@@ -51,9 +51,9 @@ The hungerbar is a direct indication to how close you are to losing the game. Wh
 ![image](https://github.com/user-attachments/assets/6f9c8ddb-9971-4b89-8e35-7d55277ca178)
 
 # How do you win?
-You win when you've caught all the different types of fishes at least once. When you win you will get a screen popup telling that you've completed the catalogue and have thus won the game. After you click the comfirm button you can still keep playing the game.  
+You win when you've caught all the different types of fishes at least once. When you win you will get a screen popup telling that you've completed the catalogue and have thus won the game. After you click the comfirm button you can continue playing the game.  
 ![image](https://github.com/user-attachments/assets/91967992-8656-4d66-b0f4-08eb18462585)
 
 # How do you lose?
-When the hunger bar reaches zero, Michael, the cat, will get up and leave. This will signify that he has gotten too hungry, then you will get a screen popup telling you that you've depleted your hunger and have thus lost the game. After you click the comfirm button you will be sent back to the main menu with your save data wiped so you can start again.   
+When the hunger bar reaches zero, Michael, the cat, will get up and leave. This will signify that he has gotten too hungry, then you will get a screen popup telling you that you've depleted your hunger and have thus lost the game. After you click the confirm button you will be sent back to the main menu with your save data wiped so you can start again.   
 ![image](https://github.com/user-attachments/assets/16d4228e-9334-47fa-b53f-4bd286e61e22)
