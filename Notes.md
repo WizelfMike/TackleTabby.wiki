@@ -1045,3 +1045,25 @@ Artists:
 Developers:
 | Name | Description |
 |------|-------------|
+| Mikey | Taking another look at the criteria of our finals and checking if everything is ticked off |
+| Daan D | Merging the cookbook tutorial highlight, taking alook at the functional design, and together with Mitchel setting the splash-screen and app-icon |
+| Mitchel | Updating the splash-screen and app-icon together with Daan |
+
+#### Standdown
+Artists:
+| Name | Description |
+|------|-------------|
+| Charlotte | The tree-sway animation is now less distracting, and finished the bucket animation |
+| Dan | Worked on art documentation |
+| Nym | Worked on Michael's walk-away animation |
+| Leanne | Worked on art documentation |
+| Simon | Finished the app-icon and worked on art documentation |
+
+Developers:
+| Name | Description |
+|------|-------------|
+| Mikey | Checked if we got everything for the criteria of our finals |
+| Daan D | Processed gotten feedback on the merge-request for the cookbook tutorial |
+| Mitchel | Michael's bucket is added to the game and updated the splash-screen together with the app-icon |
+
+***
