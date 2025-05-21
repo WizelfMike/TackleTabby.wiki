@@ -1091,3 +1091,16 @@ Developers:
 Artists:
 | Name | Description |
 |------|-------------|
+| Charlotte | Worked on art documentation |
+| Nym | Finished the line-art of Michael's walk-away animation |
+| Leanne | Worked on art documentation |
+| Simon | Worked on the powerpoint presentation and art documentation |
+
+Developers:
+| Name | Description |
+|------|-------------|
+| Mikey | Took a look at our finals rubric and updated trello |
+| Daan D | Fixed a bug were tiles could be offset a little to the right and updated the documentation where necessary |
+| Mitchel | Worked on the powerpoint presentation and helped fix the offset bug |
+
+***
