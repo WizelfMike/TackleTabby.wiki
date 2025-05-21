@@ -46,6 +46,10 @@ The same rule applies to when a type of bait hasn't been used yet:
 ![image](https://github.com/user-attachments/assets/981c86e2-73b8-42fb-a0ed-0bd0d846898e)  
 In the image above, the player can still clearly make out which type of bait to use - we didn't want to make it too difficult - but the fact it's not coloured in implies that the bait-type is yet to be used by the player to catch a fish. So after catching the turtle in the above situation, from then on will both the turtle and the grub be coloured in and not slightly obscured from the player.
 
+# What is the hungerbar?
+The hungerbar is a direct indication to how close you are to losing the game. Whenever the player catches trash one of the fishes will turn into a bone indicating that you are closer to losing. The player can also turn the bones back into fish by catching fishes, the amount of fish that get replenished will depend on what fish type is caught.  
+![image](https://github.com/user-attachments/assets/6f9c8ddb-9971-4b89-8e35-7d55277ca178)
+
 # How do you win?
 You win when you've caught all the different types of fishes at least once. When you win you will get a screen popup telling that you've completed the catalogue and have thus won the game. After you click the comfirm button you can still keep playing the game.  
 ![image](https://github.com/user-attachments/assets/91967992-8656-4d66-b0f4-08eb18462585)
