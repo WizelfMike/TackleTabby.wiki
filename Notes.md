@@ -1067,3 +1067,27 @@ Developers:
 | Mitchel | Michael's bucket is added to the game and updated the splash-screen together with the app-icon |
 
 ***
+
+### 20-05-2025
+#### Notes
+ - Dan is sick
+ - Leanne and Simon are delayed.
+
+#### Standup
+Artists:
+| Name | Description |
+|------|-------------|
+| Charlotte | Working on art documentation |
+| Nym | Continuing with the line-art of Michael's walk-away animation |
+
+Developers:
+| Name | Description |
+|------|-------------|
+| Mikey | Looking into which last bits are necessary to finish our game for friday |
+| Daan D | Extending our wiki/documentation where necessary |
+| Mitchel | Putting the development work on the powerpoint |
+
+#### Standdown
+Artists:
+| Name | Description |
+|------|-------------|
