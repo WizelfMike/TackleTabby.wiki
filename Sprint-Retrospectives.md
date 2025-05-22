@@ -63,3 +63,25 @@
 | Delivery | <ul><li>We had good results</li><li>Many animations were fully finished</li><li>Fun playable game</li></ul> |
 
 With most things all we have to do is continue with what we're doing right now. With the other things, we need to tweak our approach to keep each other in check. Take for example: volume of voice.
+
+***
+
+# Retrospective sprint 3, 22-05-2025
+
+| Feedback | Applying of feedback |
+|----------|----------------------|
+| Late small adjustments | <ul><li>Thinking further ahead when looking for a solution</li></ul> |
+|||
+| Gotten better at giving feedback, but still not optimal | <ul><li>Reminding ourselves to be more descriptive on wy thinks are good with art-work or which things to perhaps adjust</li></ul> |
+|||
+| Volume of voice was a little loud again | <ul><li>Remiding each other of our sound levels</li><li>Didn't help that other groups in the same classroom were also being very loud</li></ul> |
+|||
+| Working pace was good | <ul><li>Keep doing what we were doing, by keeping each other in check</li><li>Finished the game and what we wanted to put into it</li></ul> |
+|||
+| Communication was good | <ul><li>By keeping others up-to-date on our work</li><li>By being available especially when bugs were found</li></ul> |
+|||
+| Being ahead of planning | <ul><li>By keep having a high work-tempo, we were able to stay ahead of schedule</li><li>We were even able to add small environmental extra's</li></ul> |
+|||
+| Good team work | <ul><li>Due to the good communication and passion for the project, we kept up good work ethic which lead to nice and pleasant team-work</li></ul> |
+
+Most of these things were dictating on how to keep up the things that were already going well. Only a few were recurring e.g. volume & being easily distracted.
