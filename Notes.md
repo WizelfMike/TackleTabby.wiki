@@ -1166,3 +1166,8 @@ Artists-general:
 Developers:
 | Name | Description |
 |------|-------------|
+| Mikey | Added the win-sound, and worked on the retrospective |
+| Daan D | Added Michael's walk-away animation fully into the game, and worked on the retrospective |
+| Mitchel | Copied over the retrospective notes |
+
+***
