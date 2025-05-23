@@ -77,7 +77,7 @@ Considering that the only real con is linking the system with UI elements, this 
 # Fish Management
 Author: Mikey Clarke  
 Created on: 28-03-2025  
-Last edited on: 28-03-2025  
+Last edited on: 23-05-2025  
 Last edited by: Mikey Clarke 
 
 ## Introduction
@@ -89,6 +89,10 @@ When a combo is complete, and the different bait types have been used, a fish mu
 ## Fish Manager
 ![Fish Manager Technical Design](https://github.com/user-attachments/assets/00dd4bdc-5737-4887-95c2-9b6d34e6c671)
 The Fish Manager communicates with the Combo Manager to get it's bait combo. 
+
+## Visual Sheet  
+![Technical Design Save System](https://github.com/user-attachments/assets/0ae72ead-d123-4618-b56b-23784c636fb3)
+
 
 # bait swapping
 Author: Daan Dijkstra
