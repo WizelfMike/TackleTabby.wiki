@@ -1113,3 +1113,56 @@ Developers:
 Artists:
 | Name | Description |
 |------|-------------|
+| Nym | Colouring Michael's walk-away animation |
+| Simon | Working on art documentation |
+
+Developers:
+| Name | Description |
+|------|-------------|
+| Mikey | Adding the last sound-effects |
+| Daan D | Extending on the functional and technical design |
+| Mitchel | Copying the daily notes over to GitHub |
+
+#### Standdown
+Artists:
+| Name | Description |
+|------|-------------|
+| Nym | Finished the walk-away animation |
+| Simon | Worked on art documentation |
+
+Developers:
+| Name | Description |
+|------|-------------|
+| Mikey | Added the last sound effects, and proof-read Daan's addition to the functional design |
+| Daan D | Added onto the functional design, and started with adding Michael's walk-away animation |
+| Mitchel | Copied over the daily notes to GitHub |
+
+***
+
+### 22-05-2025
+#### Notes
+ - Dan and Charlotte are delayed by public transport
+ - Nym will be later at school due to an appointment
+
+#### Standup
+Artists:
+| Name | Description |
+|------|-------------|
+| Leanne | Working on art documentation, and doing the sprint retrospective |
+| Simon | Working on art ocumentation, and doing the sprint retrospective |
+
+Developers:
+| Name | Description |
+|------|-------------|
+| Mikey | Adding a new win-sound, proof reading documentation, and doing the retrospective |
+| Daan D | Putting Michael's walk-away animation fully in game, continuing with documentation, and doing the retrospective |
+| Mitchel | Helping where necessary, and doing the retrospective |
+
+#### Standdown
+Artists-general:
+ - Art documentation
+ - Sprint retrospective
+
+Developers:
+| Name | Description |
+|------|-------------|
