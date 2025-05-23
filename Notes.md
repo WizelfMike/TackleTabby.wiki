@@ -1104,3 +1104,12 @@ Developers:
 | Mitchel | Worked on the powerpoint presentation and helped fix the offset bug |
 
 ***
+
+### 21-05-2025
+#### Notes
+ - Charlotte is sick at home, and so are Leanne and Dan
+
+#### Standdup
+Artists:
+| Name | Description |
+|------|-------------|
