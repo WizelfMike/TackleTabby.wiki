@@ -249,6 +249,11 @@ This system has to:
 
 
 # Cookbook
+Author: Mitchel Vonk  
+Created on: 19-05-2025  
+Last edited on: 19-05-2025  
+Last edited by: Mitchel Vonk  
+
 ## Introduction
 Most mobile match-3 games tell the player which matches to make to get/achieve a specific item or object. This is a so-called `Cookbook`.
 
