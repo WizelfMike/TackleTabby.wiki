@@ -29,3 +29,18 @@ The client's feedback on what we did during the second sprint:
 | It's not very clear that bait can be moved to one's desire and that it's not blocked by the usual need for it to create a match upon moving | The client gave an idea on solving this issue through a hint/tutorial on screen, but we currently don't exactly know how to clearly convey that to the player |
 
 The client told us to focus on UX, and specifically translating the player's interaction with the game to reactive - connected - UI. And as such, this will mostly be the theme of this - the 3<sup>rd</sup> and last - sprint.
+
+***
+
+# Sprint-review 23-05-2025
+## Positive feedback
+ - Art feels like it's all made by one and the same artist, this implies that everyone kept religiously.
+ - Most stylish game. It feels like a game that could be found on the AppStore. There's only these small things - but overal very positive about the game.
+
+## Feedback on things to be changed
+| Feedback | Applying of feedback |
+|----------|----------------------|
+| It feels like there's no real consequences to moving bait around, so the hunger should start with moving bait around | Creating a User-story describing that the hunger mechanic should be bound to moving bait around instead of having to do with catching trash |
+| Catching a lot of trash should eventually result in some kind of easter egg | Creating a user-story bound to some chance of catching a special item - the easter egg |
+| It feels like the cookbook gives too much information away to the player | Creating a user-story that's about hiding the resulting fish through the use of question marks in the same way that's done in the catalogue |
+| Perhaps a dismiss option to discard your current combo progress | Creating a user-story about adding a way for the player to discard their current combo progress as sometimes you're unable to make the combo you want to |
