@@ -91,7 +91,7 @@ When a combo is complete, and the different bait types have been used, a fish mu
 The Fish Manager communicates with the Combo Manager to get it's bait combo. 
 
 ## Visual Sheet  
-![Technical Design Save System](https://github.com/user-attachments/assets/0ae72ead-d123-4618-b56b-23784c636fb3)
+![FishManager Technical Design](https://github.com/user-attachments/assets/554b5777-ff12-4da8-91bc-0d98a54fe410)
 
 
 # bait swapping
